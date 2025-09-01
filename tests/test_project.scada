@@ -1,0 +1,56 @@
+{
+    "project": {
+        "name": "测试项目",
+        "description": "用于测试的示例SCADA项目",
+        "version": "1.0.0",
+        "author": "System Test",
+        "created": "2025-06-17T18:00:00",
+        "modified": "2025-06-17T18:00:00",
+        "screens": [
+            {
+                "name": "主画面",
+                "file": "main_screen.xml",
+                "width": 1024,
+                "height": 768
+            },
+            {
+                "name": "数据画面",
+                "file": "data_screen.xml", 
+                "width": 800,
+                "height": 600
+            }
+        ],
+        "tags": [
+            {
+                "name": "温度1",
+                "type": "Real",
+                "address": "40001",
+                "description": "传感器1温度"
+            },
+            {
+                "name": "压力1",
+                "type": "Real", 
+                "address": "40002",
+                "description": "传感器1压力"
+            }
+        ],
+        "alarms": [
+            {
+                "name": "高温报警",
+                "condition": "温度1 > 80",
+                "priority": "High",
+                "message": "温度超过限值"
+            }
+        ],
+        "communication": {
+            "drivers": [
+                {
+                    "name": "PLC1",
+                    "type": "Modbus",
+                    "host": "192.168.1.100",
+                    "port": 502
+                }
+            ]
+        }
+    }
+}

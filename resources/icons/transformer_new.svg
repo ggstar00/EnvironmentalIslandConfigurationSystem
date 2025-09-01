@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- 专业变压器SVG图标 -->
+  
+  <!-- 变压器油箱 -->
+  <rect x="16" y="18" width="32" height="32" rx="2" fill="#E8F5E8" stroke="#4CAF50" stroke-width="2"/>
+  
+  <!-- 高压侧绕组 -->
+  <circle cx="26" cy="30" r="6" fill="none" stroke="#FF5722" stroke-width="2"/>
+  <circle cx="26" cy="30" r="4" fill="none" stroke="#FF5722" stroke-width="1"/>
+  
+  <!-- 低压侧绕组 -->
+  <circle cx="38" cy="30" r="6" fill="none" stroke="#2196F3" stroke-width="2"/>
+  <circle cx="38" cy="30" r="4" fill="none" stroke="#2196F3" stroke-width="1"/>
+  
+  <!-- 铁芯 -->
+  <rect x="30" y="24" width="4" height="12" fill="#9E9E9E" stroke="#616161" stroke-width="1"/>
+  
+  <!-- 高压套管 -->
+  <rect x="20" y="10" width="4" height="8" fill="#8D6E63" stroke="#5D4037" stroke-width="1"/>
+  <circle cx="22" cy="14" r="1" fill="#FFF"/>
+  <text x="22" y="8" font-family="Arial" font-size="6" fill="#333" text-anchor="middle">HV</text>
+  
+  <!-- 低压套管 -->
+  <rect x="32" y="10" width="4" height="8" fill="#8D6E63" stroke="#5D4037" stroke-width="1"/>
+  <circle cx="34" cy="14" r="1" fill="#FFF"/>
+  <text x="34" y="8" font-family="Arial" font-size="6" fill="#333" text-anchor="middle">LV</text>
+  
+  <!-- 中性点套管 -->
+  <rect x="40" y="10" width="4" height="8" fill="#8D6E63" stroke="#5D4037" stroke-width="1"/>
+  <circle cx="42" cy="14" r="1" fill="#FFF"/>
+  <text x="42" y="8" font-family="Arial" font-size="6" fill="#333" text-anchor="middle">N</text>
+  
+  <!-- 冷却装置 -->
+  <rect x="48" y="25" width="4" height="10" fill="#81C784" stroke="#4CAF50" stroke-width="1"/>
+  <rect x="48" y="26" width="4" height="1" fill="#A5D6A7"/>
+  <rect x="48" y="28" width="4" height="1" fill="#A5D6A7"/>
+  <rect x="48" y="30" width="4" height="1" fill="#A5D6A7"/>
+  <rect x="48" y="32" width="4" height="1" fill="#A5D6A7"/>
+  <rect x="48" y="34" width="4" height="1" fill="#A5D6A7"/>
+  
+  <!-- 油位指示器 -->
+  <rect x="12" y="28" width="4" height="8" fill="#FFF" stroke="#333" stroke-width="1"/>
+  <rect x="13" y="32" width="2" height="4" fill="#2196F3"/>
+  
+  <!-- 分接开关 -->
+  <rect x="20" y="42" width="24" height="4" fill="#FFE0B2" stroke="#FF9800" stroke-width="1"/>
+  <circle cx="25" cy="44" r="1" fill="#FF9800"/>
+  <circle cx="32" cy="44" r="1" fill="#FF9800"/>
+  <circle cx="39" cy="44" r="1" fill="#FF9800"/>
+  
+  <!-- 接地 -->
+  <rect x="30" y="50" width="4" height="6" fill="#795548" stroke="#5D4037" stroke-width="1"/>
+  <line x1="28" y1="56" x2="36" y2="56" stroke="#333" stroke-width="2"/>
+  <line x1="29" y1="58" x2="35" y2="58" stroke="#333" stroke-width="1"/>
+  <line x1="30" y1="60" x2="34" y2="60" stroke="#333" stroke-width="1"/>
+  
+  <!-- 额定标识 -->
+  <text x="32" y="40" font-family="Arial" font-size="6" fill="#333" text-anchor="middle">10kV/400V</text>
+  <text x="32" y="62" font-family="Arial" font-size="8" fill="#333" text-anchor="middle">变压器</text>
+</svg>

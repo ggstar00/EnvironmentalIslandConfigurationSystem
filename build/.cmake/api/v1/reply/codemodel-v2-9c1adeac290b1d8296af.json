@@ -1,0 +1,124 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-86432a4c39a5b75baea1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "IndustrialSCADA",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "IndustrialSCADA_lrelease::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-IndustrialSCADA_lrelease-Release-70cc74f50c9f4f26505b.json",
+					"name" : "IndustrialSCADA_lrelease",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SCADADesigner::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SCADADesigner-Release-e1697d0af487b503b7ff.json",
+					"name" : "SCADADesigner",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SCADADesigner_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SCADADesigner_autogen-Release-b83d76074e0307e7097a.json",
+					"name" : "SCADADesigner_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SCADADesigner_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SCADADesigner_autogen_timestamp_deps-Release-af6fcc31d337779ba78c.json",
+					"name" : "SCADADesigner_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SCADARuntime::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SCADARuntime-Release-4a27b445d8e87e896ece.json",
+					"name" : "SCADARuntime",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SCADARuntime_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SCADARuntime_autogen-Release-dc17c64034f3a0e80628.json",
+					"name" : "SCADARuntime_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SCADARuntime_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SCADARuntime_autogen_timestamp_deps-Release-17cec7fd130542d3c270.json",
+					"name" : "SCADARuntime_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "release_translations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-release_translations-Release-f69b99279166f5b50db6.json",
+					"name" : "release_translations",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/job/EnvironmentalIslandConfigurationSystem/build",
+		"source" : "E:/job/EnvironmentalIslandConfigurationSystem"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

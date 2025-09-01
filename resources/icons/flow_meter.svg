@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <!-- 流量计 -->
+  <g stroke="#333" stroke-width="2" fill="none">
+    <!-- 管道主体 -->
+    <rect x="8" y="18" width="32" height="12" fill="#E6F3FF" stroke="#0066CC" rx="6"/>
+    
+    <!-- 流量检测区域 -->
+    <rect x="18" y="20" width="12" height="8" fill="#B3E0FF" stroke="#0066CC" rx="2"/>
+    
+    <!-- 涡街发生体 -->
+    <rect x="22" y="22" width="4" height="4" fill="#666" stroke="#333"/>
+    
+    <!-- 涡流指示 -->
+    <g stroke="#0066CC" stroke-width="1" fill="none" opacity="0.7">
+      <path d="M 26,24 Q 28,22 30,24 Q 32,26 34,24"/>
+      <path d="M 26,24 Q 28,26 30,24 Q 32,22 34,24"/>
+    </g>
+    
+    <!-- 流向箭头 -->
+    <g stroke="#FF6600" stroke-width="2" fill="none">
+      <path d="M 12,16 L 36,16" marker-end="url(#arrow)"/>
+    </g>
+    
+    <!-- 传感器 -->
+    <rect x="22" y="12" width="4" height="6" fill="#FFE6E6" stroke="#CC0000" rx="1"/>
+    <line x1="24" y1="18" x2="24" y2="20" stroke="#CC0000" stroke-width="1"/>
+    
+    <!-- 显示器 -->
+    <rect x="30" y="8" width="12" height="8" fill="#000" stroke="#333" rx="1"/>
+    <text x="36" y="13" text-anchor="middle" font-family="monospace" font-size="6" fill="#00FF00">245.8</text>
+    <text x="36" y="15" text-anchor="middle" font-family="Arial" font-size="4" fill="#00FF00">m³/h</text>
+    
+    <!-- 连接线 -->
+    <line x1="24" y1="12" x2="30" y2="12" stroke="#666" stroke-width="1"/>
+    
+    <!-- 进出口法兰 -->
+    <g stroke="#666" stroke-width="2">
+      <line x1="4" y1="24" x2="8" y2="24"/>
+      <line x1="6" y1="20" x2="6" y2="28"/>
+      
+      <line x1="40" y1="24" x2="44" y2="24"/>
+      <line x1="42" y1="20" x2="42" y2="28"/>
+    </g>
+    
+    <!-- 支撑 -->
+    <g stroke="#666" stroke-width="2">
+      <line x1="16" y1="30" x2="16" y2="36"/>
+      <line x1="32" y1="30" x2="32" y2="36"/>
+      <line x1="14" y1="36" x2="34" y2="36"/>
+    </g>
+    
+    <!-- 电缆接口 -->
+    <circle cx="36" cy="20" r="2" fill="#666"/>
+    <line x1="38" y1="20" x2="42" y2="20" stroke="#000" stroke-width="2"/>
+    
+    <defs>
+      <marker id="arrow" markerWidth="8" markerHeight="6" 
+       refX="0" refY="3" orient="auto">
+        <polygon points="0 0, 8 3, 0 6" fill="#FF6600" />
+      </marker>
+    </defs>
+    
+    <!-- 标识文字 -->
+    <text x="24" y="44" text-anchor="middle" font-family="Arial" font-size="8" fill="#333">流量计</text>
+  </g>
+</svg>

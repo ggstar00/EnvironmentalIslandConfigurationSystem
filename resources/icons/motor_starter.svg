@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="starterGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e1f5fe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0288d1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 电机启动器主体 -->
+  <rect x="25" y="25" width="50" height="55" rx="5" fill="url(#starterGrad2)" stroke="#01579b" stroke-width="2"/>
+  
+  <!-- 主开关 -->
+  <rect x="40" y="30" width="20" height="12" rx="2" fill="#666" stroke="#333" stroke-width="1"/>
+  <circle cx="50" cy="36" r="4" fill="#4caf50" stroke="#2e7d32" stroke-width="1"/>
+  <text x="50" y="39" text-anchor="middle" font-size="6" fill="#fff">ON</text>
+  
+  <!-- 过载保护器 -->
+  <rect x="30" y="45" width="40" height="8" rx="2" fill="#ff9800" stroke="#e65100" stroke-width="1"/>
+  <text x="50" y="51" text-anchor="middle" font-size="8" fill="#fff">OVERLOAD</text>
+  
+  <!-- 电流设定旋钮 -->
+  <circle cx="35" cy="60" r="5" fill="#666" stroke="#333" stroke-width="1"/>
+  <path d="M 35 57 L 35 63 M 32 60 L 38 60" stroke="#fff" stroke-width="1"/>
+  <text x="35" y="70" text-anchor="middle" font-size="6" fill="#333">5-10A</text>
+  
+  <!-- 复位按钮 -->
+  <circle cx="65" cy="60" r="4" fill="#f44336" stroke="#c62828" stroke-width="1"/>
+  <text x="65" y="63" text-anchor="middle" font-size="5" fill="#fff">RST</text>
+  <text x="65" y="70" text-anchor="middle" font-size="6" fill="#333">复位</text>
+  
+  <!-- 输入端子 -->
+  <rect x="10" y="35" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="17" y="39" text-anchor="middle" font-size="5" fill="#fff">L1</text>
+  
+  <rect x="10" y="45" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="17" y="49" text-anchor="middle" font-size="5" fill="#fff">L2</text>
+  
+  <rect x="10" y="55" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="17" y="59" text-anchor="middle" font-size="5" fill="#fff">L3</text>
+  
+  <!-- 输出端子 -->
+  <rect x="75" y="35" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="82" y="39" text-anchor="middle" font-size="5" fill="#fff">T1</text>
+  
+  <rect x="75" y="45" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="82" y="49" text-anchor="middle" font-size="5" fill="#fff">T2</text>
+  
+  <rect x="75" y="55" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="82" y="59" text-anchor="middle" font-size="5" fill="#fff">T3</text>
+  
+  <!-- 状态指示灯 -->
+  <circle cx="50" cy="18" r="3" fill="#4caf50" stroke="#2e7d32" stroke-width="1"/>
+  <text x="50" y="12" text-anchor="middle" font-size="6" fill="#333">RUN</text>
+  
+  <text x="50" y="92" text-anchor="middle" font-size="8" fill="#333">电机启动器</text>
+</svg>

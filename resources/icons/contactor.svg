@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="contactorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8f5e8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#43a047;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 接触器主体 -->
+  <rect x="30" y="30" width="40" height="50" rx="4" fill="url(#contactorGrad)" stroke="#2e7d32" stroke-width="2"/>
+  
+  <!-- 主触点 -->
+  <rect x="35" y="35" width="10" height="5" fill="#666" stroke="#333" stroke-width="1"/>
+  <rect x="35" y="45" width="10" height="5" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="40" y="42" text-anchor="middle" font-size="6" fill="#333">L1</text>
+  
+  <rect x="55" y="35" width="10" height="5" fill="#666" stroke="#333" stroke-width="1"/>
+  <rect x="55" y="45" width="10" height="5" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="60" y="42" text-anchor="middle" font-size="6" fill="#333">L2</text>
+  
+  <!-- 动触点 -->
+  <rect x="37" y="52" width="6" height="3" fill="#ff9800" stroke="#e65100" stroke-width="1"/>
+  <rect x="57" y="52" width="6" height="3" fill="#ff9800" stroke="#e65100" stroke-width="1"/>
+  
+  <!-- 线圈 -->
+  <rect x="40" y="60" width="20" height="8" rx="2" fill="#ffeb3b" stroke="#f57c00" stroke-width="1"/>
+  <text x="50" y="66" text-anchor="middle" font-size="6" fill="#333">AC220V</text>
+  
+  <!-- 控制电源端子 -->
+  <rect x="15" y="65" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="22" y="69" text-anchor="middle" font-size="5" fill="#fff">A1</text>
+  
+  <rect x="70" y="65" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="77" y="69" text-anchor="middle" font-size="5" fill="#fff">A2</text>
+  
+  <!-- 辅助触点 -->
+  <rect x="32" y="72" width="8" height="4" fill="#2196f3" stroke="#0d47a1" stroke-width="1"/>
+  <text x="36" y="75" text-anchor="middle" font-size="4" fill="#fff">NO</text>
+  
+  <rect x="60" y="72" width="8" height="4" fill="#f44336" stroke="#c62828" stroke-width="1"/>
+  <text x="64" y="75" text-anchor="middle" font-size="4" fill="#fff">NC</text>
+  
+  <!-- 状态指示 -->
+  <circle cx="50" cy="25" r="4" fill="#4caf50" stroke="#2e7d32" stroke-width="1"/>
+  <text x="50" y="28" text-anchor="middle" font-size="6" fill="#fff">ON</text>
+  
+  <!-- 连接线 -->
+  <path d="M 40 32 L 40 20 L 30 15" stroke="#333" stroke-width="1" fill="none"/>
+  <path d="M 60 32 L 60 20 L 70 15" stroke="#333" stroke-width="1" fill="none"/>
+  
+  <text x="50" y="92" text-anchor="middle" font-size="8" fill="#333">接触器</text>
+</svg>

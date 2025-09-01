@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="gateGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f3e5f5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9c27b0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 阀体 -->
+  <rect x="35" y="40" width="30" height="30" rx="5" fill="url(#gateGrad)" stroke="#6a1b9a" stroke-width="2"/>
+  
+  <!-- 进料管 -->
+  <rect x="10" y="52" width="25" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 出料管 -->
+  <rect x="65" y="52" width="25" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 阀杆 -->
+  <rect x="48" y="15" width="4" height="25" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 手轮 -->
+  <circle cx="50" cy="12" r="8" fill="none" stroke="#666" stroke-width="2"/>
+  <path d="M 45 12 L 55 12 M 50 7 L 50 17 M 47 9 L 53 15 M 53 9 L 47 15" stroke="#666" stroke-width="1"/>
+  
+  <!-- 闸板 -->
+  <rect x="45" y="48" width="10" height="14" fill="#ffeb3b" stroke="#f57c00" stroke-width="1"/>
+  
+  <!-- 阀座密封面 -->
+  <rect x="38" y="54" width="24" height="2" fill="#f44336"/>
+  
+  <!-- 开关指示 -->
+  <text x="25" y="35" font-size="8" fill="#4caf50">开</text>
+  <text x="70" y="35" font-size="8" fill="#f44336">关</text>
+  
+  <!-- 操作标识 -->
+  <circle cx="20" cy="30" r="3" fill="#4caf50"/>
+  <circle cx="80" cy="30" r="3" fill="#f44336"/>
+  
+  <text x="50" y="90" text-anchor="middle" font-size="8" fill="#333">闸阀</text>
+</svg>

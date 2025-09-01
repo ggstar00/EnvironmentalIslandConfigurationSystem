@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <!-- 湿式洗涤器 -->
+  <g stroke="#333" stroke-width="2" fill="none">
+    <!-- 主体塔身 -->
+    <rect x="12" y="8" width="24" height="32" fill="#E6F7FF" stroke="#0066CC" rx="4"/>
+    
+    <!-- 水位线 -->
+    <line x1="14" y1="28" x2="34" y2="28" stroke="#0099CC" stroke-width="2"/>
+    
+    <!-- 水池区域 -->
+    <rect x="14" y="28" width="20" height="10" fill="#B3E0FF" opacity="0.6"/>
+    
+    <!-- 喷淋系统 -->
+    <g stroke="#0066CC" stroke-width="1">
+      <line x1="16" y1="12" x2="16" y2="16"/>
+      <line x1="20" y1="12" x2="20" y2="16"/>
+      <line x1="24" y1="12" x2="24" y2="16"/>
+      <line x1="28" y1="12" x2="28" y2="16"/>
+      <line x1="32" y1="12" x2="32" y2="16"/>
+    </g>
+    
+    <!-- 水滴 -->
+    <g fill="#0099CC" opacity="0.7">
+      <circle cx="16" cy="18" r="1"/>
+      <circle cx="20" cy="20" r="1"/>
+      <circle cx="24" cy="19" r="1"/>
+      <circle cx="28" cy="21" r="1"/>
+      <circle cx="32" cy="18" r="1"/>
+      
+      <circle cx="18" cy="22" r="1"/>
+      <circle cx="22" cy="24" r="1"/>
+      <circle cx="26" cy="23" r="1"/>
+      <circle cx="30" cy="25" r="1"/>
+    </g>
+    
+    <!-- 填料层 -->
+    <g stroke="#666" stroke-width="1" fill="#DDD" opacity="0.8">
+      <rect x="16" y="16" width="16" height="8" rx="1"/>
+    </g>
+    
+    <!-- 填料结构 -->
+    <g stroke="#666" stroke-width="0.5">
+      <line x1="18" y1="16" x2="18" y2="24"/>
+      <line x1="22" y1="16" x2="22" y2="24"/>
+      <line x1="26" y1="16" x2="26" y2="24"/>
+      <line x1="30" y1="16" x2="30" y2="24"/>
+      
+      <line x1="16" y1="18" x2="32" y2="18"/>
+      <line x1="16" y1="20" x2="32" y2="20"/>
+      <line x1="16" y1="22" x2="32" y2="22"/>
+    </g>
+    
+    <!-- 烟气进口 -->
+    <line x1="8" y1="32" x2="12" y2="32" stroke="#FF6600" stroke-width="4"/>
+    <polygon points="6,30 6,34 10,32" fill="#FF6600"/>
+    
+    <!-- 净烟气出口 -->
+    <line x1="36" y1="16" x2="40" y2="16" stroke="#0066CC" stroke-width="4"/>
+    <polygon points="38,14 38,18 42,16" fill="#0066CC"/>
+    
+    <!-- 循环水进口 -->
+    <line x1="24" y1="4" x2="24" y2="8" stroke="#0099CC" stroke-width="3"/>
+    <polygon points="22,6 26,6 24,2" fill="#0099CC"/>
+    
+    <!-- 废水出口 -->
+    <line x1="24" y1="40" x2="24" y2="44" stroke="#666" stroke-width="3"/>
+    <polygon points="22,42 26,42 24,46" fill="#666"/>
+    
+    <!-- 循环泵 -->
+    <circle cx="40" cy="34" r="4" fill="#00AA00" stroke="#333"/>
+    <line x1="36" y1="34" x2="32" y2="34" stroke="#0099CC" stroke-width="2"/>
+    <line x1="44" y1="34" x2="44" y2="28" stroke="#0099CC" stroke-width="2"/>
+    <line x1="44" y1="28" x2="36" y2="28" stroke="#0099CC" stroke-width="2"/>
+    <line x1="36" y1="28" x2="36" y2="12" stroke="#0099CC" stroke-width="2"/>
+    
+    <!-- 标识文字 -->
+    <text x="24" y="47" text-anchor="middle" font-family="Arial" font-size="7" fill="#333">湿洗器</text>
+  </g>
+</svg>

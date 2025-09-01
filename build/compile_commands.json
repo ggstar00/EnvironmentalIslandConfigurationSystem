@@ -1,0 +1,446 @@
+[
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\SCADADesigner_autogen\\mocs_compilation.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\build\\SCADADesigner_autogen\\mocs_compilation.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/build/SCADADesigner_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/SCADADesigner_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\core\\ApplicationManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\core\\ApplicationManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/core/ApplicationManager.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/core/ApplicationManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\core\\DatabaseManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\core\\DatabaseManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/core/DatabaseManager.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/core/DatabaseManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\core\\ConfigManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\core\\ConfigManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/core/ConfigManager.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/core/ConfigManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\core\\ProjectFile.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\core\\ProjectFile.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/core/ProjectFile.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/core/ProjectFile.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\core\\ProjectManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\core\\ProjectManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/core/ProjectManager.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/core/ProjectManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\HMIDesigner.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\HMIDesigner.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/HMIDesigner.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/HMIDesigner.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\GraphicElement.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\GraphicElement.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/GraphicElement.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/GraphicElement.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\ToolboxWidget.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\ToolboxWidget.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/ToolboxWidget.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/ToolboxWidget.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\DesignerGraphicsView.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\DesignerGraphicsView.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/DesignerGraphicsView.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/DesignerGraphicsView.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\DevicePropertiesPanel.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\DevicePropertiesPanel.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/DevicePropertiesPanel.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/DevicePropertiesPanel.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\toolbox\\ToolboxManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\toolbox\\ToolboxManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/toolbox/ToolboxManager.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/toolbox/ToolboxManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\toolbox\\ToolboxCategory.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\toolbox\\ToolboxCategory.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/toolbox/ToolboxCategory.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/toolbox/ToolboxCategory.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\toolbox\\DesulfurizationToolbox.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\toolbox\\DesulfurizationToolbox.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/toolbox/DesulfurizationToolbox.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/toolbox/DesulfurizationToolbox.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\toolbox\\DenitrificationToolbox.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\toolbox\\DenitrificationToolbox.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/toolbox/DenitrificationToolbox.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/toolbox/DenitrificationToolbox.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\toolbox\\DustRemovalToolbox.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\toolbox\\DustRemovalToolbox.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/toolbox/DustRemovalToolbox.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/toolbox/DustRemovalToolbox.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\toolbox\\MonitoringInstrumentsToolbox.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\toolbox\\MonitoringInstrumentsToolbox.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/toolbox/MonitoringInstrumentsToolbox.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/toolbox/MonitoringInstrumentsToolbox.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\commands\\BaseCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\BaseCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/BaseCommand.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/commands/BaseCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\commands\\MoveCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\MoveCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/MoveCommand.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/commands/MoveCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\commands\\AlignCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\AlignCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/AlignCommand.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/commands/AlignCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\commands\\DeleteCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\DeleteCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/DeleteCommand.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/commands/DeleteCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\commands\\CreateCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\CreateCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/CreateCommand.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/commands/CreateCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\commands\\DragMoveCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\DragMoveCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/DragMoveCommand.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/commands/DragMoveCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\commands\\DistributeCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\DistributeCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/DistributeCommand.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/commands/DistributeCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\designer\\commands\\KeyboardMoveCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\KeyboardMoveCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/KeyboardMoveCommand.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/designer/commands/KeyboardMoveCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\communication\\CommunicationManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\communication\\CommunicationManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/communication/CommunicationManager.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/communication/CommunicationManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\historian\\HistorianManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\historian\\HistorianManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/historian/HistorianManager.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/historian/HistorianManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\reporting\\ReportDesigner.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\reporting\\ReportDesigner.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/reporting/ReportDesigner.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/reporting/ReportDesigner.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\alarm\\AlarmManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\alarm\\AlarmManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/alarm/AlarmManager.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/alarm/AlarmManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\control\\ReverseControlManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\control\\ReverseControlManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/control/ReverseControlManager.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/control/ReverseControlManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\algorithm\\AlgorithmScheduler.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\algorithm\\AlgorithmScheduler.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/algorithm/AlgorithmScheduler.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/algorithm/AlgorithmScheduler.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\modules\\algorithm\\ScriptEngine.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\algorithm\\ScriptEngine.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/algorithm/ScriptEngine.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/modules/algorithm/ScriptEngine.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\ui\\NewProjectWizard.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\ui\\NewProjectWizard.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/ui/NewProjectWizard.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/ui/NewProjectWizard.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\stub_implementations.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\stub_implementations.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/stub_implementations.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/stub_implementations.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\designer_main.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\designer_main.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/designer_main.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/designer_main.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\src\\ui\\DesignerWindow.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\ui\\DesignerWindow.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/ui/DesignerWindow.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/src/ui/DesignerWindow.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_DESIGNER_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADADesigner.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADADesigner.dir\\qrc_resources.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\build\\qrc_resources.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/build/qrc_resources.cpp",
+  "output": "CMakeFiles/SCADADesigner.dir/qrc_resources.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\SCADARuntime_autogen\\mocs_compilation.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\build\\SCADARuntime_autogen\\mocs_compilation.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/build/SCADARuntime_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/SCADARuntime_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\core\\ApplicationManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\core\\ApplicationManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/core/ApplicationManager.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/core/ApplicationManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\core\\DatabaseManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\core\\DatabaseManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/core/DatabaseManager.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/core/DatabaseManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\core\\ConfigManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\core\\ConfigManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/core/ConfigManager.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/core/ConfigManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\core\\ProjectFile.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\core\\ProjectFile.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/core/ProjectFile.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/core/ProjectFile.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\core\\ProjectManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\core\\ProjectManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/core/ProjectManager.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/core/ProjectManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\HMIDesigner.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\HMIDesigner.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/HMIDesigner.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/HMIDesigner.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\GraphicElement.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\GraphicElement.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/GraphicElement.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/GraphicElement.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\ToolboxWidget.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\ToolboxWidget.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/ToolboxWidget.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/ToolboxWidget.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\DesignerGraphicsView.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\DesignerGraphicsView.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/DesignerGraphicsView.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/DesignerGraphicsView.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\DevicePropertiesPanel.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\DevicePropertiesPanel.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/DevicePropertiesPanel.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/DevicePropertiesPanel.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\toolbox\\ToolboxManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\toolbox\\ToolboxManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/toolbox/ToolboxManager.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/toolbox/ToolboxManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\toolbox\\ToolboxCategory.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\toolbox\\ToolboxCategory.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/toolbox/ToolboxCategory.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/toolbox/ToolboxCategory.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\toolbox\\DesulfurizationToolbox.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\toolbox\\DesulfurizationToolbox.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/toolbox/DesulfurizationToolbox.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/toolbox/DesulfurizationToolbox.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\toolbox\\DenitrificationToolbox.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\toolbox\\DenitrificationToolbox.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/toolbox/DenitrificationToolbox.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/toolbox/DenitrificationToolbox.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\toolbox\\DustRemovalToolbox.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\toolbox\\DustRemovalToolbox.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/toolbox/DustRemovalToolbox.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/toolbox/DustRemovalToolbox.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\toolbox\\MonitoringInstrumentsToolbox.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\toolbox\\MonitoringInstrumentsToolbox.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/toolbox/MonitoringInstrumentsToolbox.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/toolbox/MonitoringInstrumentsToolbox.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\commands\\BaseCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\BaseCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/BaseCommand.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/commands/BaseCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\commands\\MoveCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\MoveCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/MoveCommand.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/commands/MoveCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\commands\\AlignCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\AlignCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/AlignCommand.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/commands/AlignCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\commands\\DeleteCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\DeleteCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/DeleteCommand.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/commands/DeleteCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\commands\\CreateCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\CreateCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/CreateCommand.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/commands/CreateCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\commands\\DragMoveCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\DragMoveCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/DragMoveCommand.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/commands/DragMoveCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\commands\\DistributeCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\DistributeCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/DistributeCommand.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/commands/DistributeCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\designer\\commands\\KeyboardMoveCommand.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\designer\\commands\\KeyboardMoveCommand.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/designer/commands/KeyboardMoveCommand.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/designer/commands/KeyboardMoveCommand.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\communication\\CommunicationManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\communication\\CommunicationManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/communication/CommunicationManager.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/communication/CommunicationManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\historian\\HistorianManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\historian\\HistorianManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/historian/HistorianManager.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/historian/HistorianManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\reporting\\ReportDesigner.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\reporting\\ReportDesigner.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/reporting/ReportDesigner.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/reporting/ReportDesigner.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\alarm\\AlarmManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\alarm\\AlarmManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/alarm/AlarmManager.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/alarm/AlarmManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\control\\ReverseControlManager.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\control\\ReverseControlManager.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/control/ReverseControlManager.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/control/ReverseControlManager.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\algorithm\\AlgorithmScheduler.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\algorithm\\AlgorithmScheduler.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/algorithm/AlgorithmScheduler.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/algorithm/AlgorithmScheduler.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\modules\\algorithm\\ScriptEngine.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\modules\\algorithm\\ScriptEngine.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/modules/algorithm/ScriptEngine.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/modules/algorithm/ScriptEngine.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\ui\\NewProjectWizard.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\ui\\NewProjectWizard.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/ui/NewProjectWizard.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/ui/NewProjectWizard.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\stub_implementations.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\stub_implementations.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/stub_implementations.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/stub_implementations.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\runtime_main.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\runtime_main.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/runtime_main.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/runtime_main.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\src\\ui\\RuntimeWindow.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\src\\ui\\RuntimeWindow.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/src/ui/RuntimeWindow.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/src/ui/RuntimeWindow.cpp.obj"
+},
+{
+  "directory": "E:/job/EnvironmentalIslandConfigurationSystem/build",
+  "command": "D:\\QT\\qt6\\Tools\\mingw1120_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DPYTHON_ENABLED -DQT_CHARTS_LIB -DQT_CONCURRENT_LIB -DQT_CORE_LIB -DQT_DISABLE_DEPRECATED_BEFORE=0x060000 -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_PRINTSUPPORT_LIB -DQT_QMLBUILTINS_LIB -DQT_QMLINTEGRATION_LIB -DQT_QMLMODELS_LIB -DQT_QML_LIB -DQT_QUICKCONTROLS2_LIB -DQT_QUICK_LIB -DQT_SERIALPORT_LIB -DQT_SQL_LIB -DQT_SVG_LIB -DQT_WEBSOCKETS_LIB -DQT_WIDGETS_LIB -DSCADA_RUNTIME_MODE -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/SCADARuntime.dir/includes_CXX.rsp -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\SCADARuntime.dir\\qrc_resources.cpp.obj -c E:\\job\\EnvironmentalIslandConfigurationSystem\\build\\qrc_resources.cpp",
+  "file": "E:/job/EnvironmentalIslandConfigurationSystem/build/qrc_resources.cpp",
+  "output": "CMakeFiles/SCADARuntime.dir/qrc_resources.cpp.obj"
+}
+]

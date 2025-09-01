@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+  <!-- 撤销图标 -->
+  <g stroke="#333" stroke-width="1.5" fill="none">
+    <!-- 弯曲箭头 -->
+    <path d="M 12,5 Q 8,2 4,5 Q 3,6 3,8" stroke="#0066CC"/>
+    <polygon points="2,6 3,8 4,6" fill="#0066CC" stroke="#0066CC"/>
+    
+    <!-- 继续的弧线 -->
+    <path d="M 3,8 Q 3,12 8,12 Q 12,12 12,8" stroke="#0066CC" opacity="0.5"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- 输送机SVG图标 -->
+  <!-- 输送带 -->
+  <rect x="8" y="28" width="48" height="8" fill="#333" stroke="#000" stroke-width="1"/>
+  
+  <!-- 滚筒 -->
+  <circle cx="12" cy="32" r="6" fill="#666" stroke="#000" stroke-width="1"/>
+  <circle cx="52" cy="32" r="6" fill="#666" stroke="#000" stroke-width="1"/>
+  
+  <!-- 支撑框架 -->
+  <rect x="6" y="38" width="4" height="12" fill="#555" stroke="#000" stroke-width="1"/>
+  <rect x="54" y="38" width="4" height="12" fill="#555" stroke="#000" stroke-width="1"/>
+  <rect x="6" y="48" width="52" height="2" fill="#555" stroke="#000" stroke-width="1"/>
+  
+  <!-- 物料 -->
+  <rect x="20" y="26" width="8" height="4" fill="#8B4513" stroke="#654321" stroke-width="0.5"/>
+  <rect x="32" y="26" width="6" height="4" fill="#8B4513" stroke="#654321" stroke-width="0.5"/>
+  
+  <!-- 运动方向箭头 -->
+  <path d="M 44 20 L 50 24 L 44 28 Z" fill="#FF6B35" stroke="#CC5429" stroke-width="1"/>
+  <text x="32" y="18" font-family="Arial" font-size="8" fill="#333" text-anchor="middle">输送机</text>
+</svg>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <!-- 氨喷射格栅 -->
+  <g stroke="#333" stroke-width="2" fill="none">
+    <!-- 主管道 -->
+    <rect x="4" y="20" width="40" height="8" fill="#E6F3FF" stroke="#0066CC" rx="2"/>
+    
+    <!-- 喷射孔 -->
+    <g stroke="#0066CC" stroke-width="1">
+      <line x1="8" y1="20" x2="8" y2="16"/>
+      <line x1="12" y1="20" x2="12" y2="16"/>
+      <line x1="16" y1="20" x2="16" y2="16"/>
+      <line x1="20" y1="20" x2="20" y2="16"/>
+      <line x1="24" y1="20" x2="24" y2="16"/>
+      <line x1="28" y1="20" x2="28" y2="16"/>
+      <line x1="32" y1="20" x2="32" y2="16"/>
+      <line x1="36" y1="20" x2="36" y2="16"/>
+      <line x1="40" y1="20" x2="40" y2="16"/>
+      
+      <line x1="8" y1="28" x2="8" y2="32"/>
+      <line x1="12" y1="28" x2="12" y2="32"/>
+      <line x1="16" y1="28" x2="16" y2="32"/>
+      <line x1="20" y1="28" x2="20" y2="32"/>
+      <line x1="24" y1="28" x2="24" y2="32"/>
+      <line x1="28" y1="28" x2="28" y2="32"/>
+      <line x1="32" y1="28" x2="32" y2="32"/>
+      <line x1="36" y1="28" x2="36" y2="32"/>
+      <line x1="40" y1="28" x2="40" y2="32"/>
+    </g>
+    
+    <!-- 喷射液滴 -->
+    <g fill="#00CCFF" opacity="0.7">
+      <circle cx="8" cy="14" r="1"/>
+      <circle cx="12" cy="13" r="1"/>
+      <circle cx="16" cy="14" r="1"/>
+      <circle cx="20" cy="13" r="1"/>
+      <circle cx="24" cy="14" r="1"/>
+      <circle cx="28" cy="13" r="1"/>
+      <circle cx="32" cy="14" r="1"/>
+      <circle cx="36" cy="13" r="1"/>
+      <circle cx="40" cy="14" r="1"/>
+      
+      <circle cx="8" cy="34" r="1"/>
+      <circle cx="12" cy="35" r="1"/>
+      <circle cx="16" cy="34" r="1"/>
+      <circle cx="20" cy="35" r="1"/>
+      <circle cx="24" cy="34" r="1"/>
+      <circle cx="28" cy="35" r="1"/>
+      <circle cx="32" cy="34" r="1"/>
+      <circle cx="36" cy="35" r="1"/>
+      <circle cx="40" cy="34" r="1"/>
+    </g>
+    
+    <!-- 进料口 -->
+    <line x1="2" y1="24" x2="4" y2="24" stroke="#0066CC" stroke-width="4"/>
+    <polygon points="0,22 0,26 3,24" fill="#0066CC"/>
+    
+    <!-- 支撑架 -->
+    <g stroke="#666" stroke-width="2">
+      <line x1="8" y1="32" x2="8" y2="40"/>
+      <line x1="24" y1="32" x2="24" y2="40"/>
+      <line x1="40" y1="32" x2="40" y2="40"/>
+      <line x1="6" y1="40" x2="42" y2="40"/>
+    </g>
+    
+    <!-- 烟气流向 -->
+    <g stroke="#FF6600" stroke-width="2" fill="none" opacity="0.6">
+      <path d="M 4,8 L 44,8" marker-end="url(#arrowhead)"/>
+      <path d="M 4,12 L 44,12" marker-end="url(#arrowhead)"/>
+    </g>
+    
+    <defs>
+      <marker id="arrowhead" markerWidth="8" markerHeight="6" 
+       refX="0" refY="3" orient="auto">
+        <polygon points="0 0, 8 3, 0 6" fill="#FF6600" />
+      </marker>
+    </defs>
+    
+    <!-- 标识文字 -->
+    <text x="24" y="46" text-anchor="middle" font-family="Arial" font-size="7" fill="#333">喷射格栅</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;!-- 撤销图标 --&gt;
+  &lt;g stroke="#333" stroke-width="1.5" fill="none"&gt;
+    &lt;!-- 弯曲箭头 --&gt;
+    &lt;path d="M 12,5 Q 8,2 4,5 Q 3,6 3,8" stroke="#0066CC"/&gt;
+    &lt;polygon points="2,6 3,8 4,6" fill="#0066CC" stroke="#0066CC"/&gt;
+    
+    &lt;!-- 继续的弧线 --&gt;
+    &lt;path d="M 3,8 Q 3,12 8,12 Q 12,12 12,8" stroke="#0066CC" opacity="0.5"/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;

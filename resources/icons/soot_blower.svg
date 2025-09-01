@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <!-- 声波吹灰器 -->
+  <g stroke="#333" stroke-width="2" fill="none">
+    <!-- 主体外壳 -->
+    <rect x="10" y="16" width="28" height="16" fill="#F0F0F0" stroke="#666" rx="4"/>
+    
+    <!-- 声波发生器 -->
+    <circle cx="18" cy="24" r="6" fill="#FFE6E6" stroke="#CC0000"/>
+    <circle cx="30" cy="24" r="6" fill="#FFE6E6" stroke="#CC0000"/>
+    
+    <!-- 声波波纹 -->
+    <g stroke="#CC0000" stroke-width="1.5" fill="none" opacity="0.6">
+      <circle cx="18" cy="24" r="8"/>
+      <circle cx="18" cy="24" r="10"/>
+      <circle cx="18" cy="24" r="12"/>
+      
+      <circle cx="30" cy="24" r="8"/>
+      <circle cx="30" cy="24" r="10"/>
+      <circle cx="30" cy="24" r="12"/>
+    </g>
+    
+    <!-- 控制面板 -->
+    <rect x="12" y="18" width="8" height="4" fill="#333" rx="1"/>
+    <rect x="28" y="18" width="8" height="4" fill="#333" rx="1"/>
+    
+    <!-- 指示灯 -->
+    <circle cx="14" cy="20" r="1" fill="#00FF00"/>
+    <circle cx="16" cy="20" r="1" fill="#00FF00"/>
+    <circle cx="18" cy="20" r="1" fill="#FF0000"/>
+    
+    <circle cx="30" cy="20" r="1" fill="#00FF00"/>
+    <circle cx="32" cy="20" r="1" fill="#00FF00"/>
+    <circle cx="34" cy="20" r="1" fill="#FF0000"/>
+    
+    <!-- 安装支架 -->
+    <g stroke="#666" stroke-width="2">
+      <line x1="10" y1="32" x2="8" y2="36"/>
+      <line x1="38" y1="32" x2="40" y2="36"/>
+      <line x1="6" y1="36" x2="42" y2="36"/>
+    </g>
+    
+    <!-- 电源线 -->
+    <g stroke="#000" stroke-width="2">
+      <line x1="24" y1="16" x2="24" y2="12"/>
+      <line x1="22" y1="12" x2="26" y2="12"/>
+      <line x1="23" y1="10" x2="25" y2="10"/>
+    </g>
+    
+    <!-- 压缩空气入口 -->
+    <line x1="10" y1="20" x2="6" y2="20" stroke="#0066CC" stroke-width="3"/>
+    <polygon points="8,18 8,22 4,20" fill="#0066CC"/>
+    
+    <!-- 声波传播方向 -->
+    <g stroke="#FF6600" stroke-width="1.5" fill="none" opacity="0.8">
+      <path d="M 38,20 L 44,20" marker-end="url(#soundwave)"/>
+      <path d="M 38,24 L 44,24" marker-end="url(#soundwave)"/>
+      <path d="M 38,28 L 44,28" marker-end="url(#soundwave)"/>
+    </g>
+    
+    <defs>
+      <marker id="soundwave" markerWidth="10" markerHeight="8" 
+       refX="0" refY="4" orient="auto">
+        <path d="M0,2 Q5,4 0,6" stroke="#FF6600" stroke-width="1.5" fill="none"/>
+      </marker>
+    </defs>
+    
+    <!-- 标识文字 -->
+    <text x="24" y="44" text-anchor="middle" font-family="Arial" font-size="7" fill="#333">吹灰器</text>
+  </g>
+</svg>

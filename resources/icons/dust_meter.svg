@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <!-- 粉尘计 -->
+  <g stroke="#333" stroke-width="2" fill="none">
+    <!-- 主体外壳 -->
+    <rect x="8" y="8" width="32" height="24" fill="#F0F8FF" stroke="#0066CC" rx="4"/>
+    
+    <!-- 显示屏 -->
+    <rect x="12" y="12" width="16" height="10" fill="#000" stroke="#333" rx="2"/>
+    
+    <!-- 数字显示 -->
+    <text x="20" y="19" text-anchor="middle" font-family="monospace" font-size="8" fill="#00FF00">125.3</text>
+    <text x="20" y="27" text-anchor="middle" font-family="Arial" font-size="6" fill="#00FF00">mg/m³</text>
+    
+    <!-- 激光检测区域 -->
+    <rect x="30" y="14" width="8" height="6" fill="#FFE6E6" stroke="#CC0000" rx="1"/>
+    
+    <!-- 激光束 -->
+    <g stroke="#FF0000" stroke-width="1" opacity="0.8">
+      <line x1="32" y1="17" x2="36" y2="17"/>
+      <line x1="31" y1="16" x2="37" y2="16"/>
+      <line x1="31" y1="18" x2="37" y2="18"/>
+    </g>
+    
+    <!-- 粉尘颗粒 -->
+    <g fill="#999" opacity="0.6">
+      <circle cx="32" cy="15" r="0.5"/>
+      <circle cx="34" cy="17" r="0.5"/>
+      <circle cx="36" cy="16" r="0.5"/>
+      <circle cx="33" cy="18" r="0.5"/>
+      <circle cx="35" cy="15" r="0.5"/>
+    </g>
+    
+    <!-- 控制按钮 -->
+    <g fill="#DDD" stroke="#666">
+      <circle cx="14" cy="26" r="2"/>
+      <circle cx="20" cy="26" r="2"/>
+      <circle cx="26" cy="26" r="2"/>
+    </g>
+    
+    <!-- 指示灯 -->
+    <circle cx="32" cy="26" r="1.5" fill="#00FF00"/>
+    <circle cx="36" cy="26" r="1.5" fill="#FF0000"/>
+    
+    <!-- 连接线缆 -->
+    <g stroke="#666" stroke-width="2">
+      <line x1="24" y1="32" x2="24" y2="36"/>
+      <line x1="22" y1="36" x2="26" y2="36"/>
+    </g>
+    
+    <!-- 气体采样管 -->
+    <line x1="40" y1="17" x2="44" y2="17" stroke="#0066CC" stroke-width="3"/>
+    <polygon points="42,15 42,19 46,17" fill="#0066CC"/>
+    
+    <!-- 标识文字 -->
+    <text x="24" y="44" text-anchor="middle" font-family="Arial" font-size="8" fill="#333">粉尘计</text>
+  </g>
+</svg>

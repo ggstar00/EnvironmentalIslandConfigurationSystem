@@ -1,0 +1,234 @@
+// 从之前的临时文件复制工业设备绘制方法并添加到 GraphicElement.cpp 
+// 这些方法应该添加到文件末尾
+
+// 脱硫塔绘制
+void GraphicElement::paintFGDTower(QPainter *painter, const QRectF &rect)
+{
+    painter->save();
+    
+    // 塔身主体
+    QRectF tower = rect.adjusted(rect.width() * 0.2, rect.height() * 0.1, 
+                                -rect.width() * 0.2, -rect.height() * 0.3);
+    painter->setBrush(QBrush(QColor(200, 200, 200)));
+    painter->setPen(QPen(Qt::black, 2));
+    painter->drawRoundedRect(tower, 5, 5);
+    
+    // 内部结构线
+    for (int i = 1; i <= 3; i++) {
+        qreal y = tower.top() + tower.height() * i / 4;
+        painter->drawLine(tower.left() + 10, y, tower.right() - 10, y);
+    }
+    
+    // 标签
+    if (!m_name.isEmpty()) {
+        painter->setPen(Qt::black);
+        painter->drawText(rect.adjusted(5, 5, -5, -5), Qt::AlignCenter, m_name);
+    }
+    
+    painter->restore();
+}
+
+// 循环泵绘制
+void GraphicElement::paintCirculationPump(QPainter *painter, const QRectF &rect)
+{
+    painter->save();
+    
+    // 泵体（圆形）
+    QRectF body = rect.adjusted(rect.width() * 0.15, rect.height() * 0.15,
+                               -rect.width() * 0.15, -rect.height() * 0.15);
+    painter->setBrush(QBrush(QColor(100, 150, 200)));
+    painter->setPen(QPen(Qt::black, 2));
+    painter->drawEllipse(body);
+    
+    // 叶轮
+    painter->setBrush(QBrush(QColor(50, 100, 150)));
+    QRectF impeller = body.adjusted(body.width() * 0.3, body.height() * 0.3,
+                                   -body.width() * 0.3, -body.height() * 0.3);
+    painter->drawEllipse(impeller);
+    
+    // 标签
+    if (!m_name.isEmpty()) {
+        painter->setPen(Qt::black);
+        painter->drawText(rect.adjusted(2, 2, -2, -2), Qt::AlignBottom | Qt::AlignCenter, m_name);
+    }
+    
+    painter->restore();
+}
+
+// SCR反应器绘制  
+void GraphicElement::paintSCRReactor(QPainter *painter, const QRectF &rect)
+{
+    painter->save();
+    
+    // 反应器主体
+    QRectF reactor = rect.adjusted(rect.width() * 0.1, rect.height() * 0.15,
+                                  -rect.width() * 0.1, -rect.height() * 0.15);
+    painter->setBrush(QBrush(QColor(220, 180, 140)));
+    painter->setPen(QPen(Qt::black, 2));
+    painter->drawRoundedRect(reactor, 8, 8);
+    
+    // 催化剂层
+    for (int i = 1; i <= 2; i++) {
+        qreal y = reactor.top() + reactor.height() * i / 3;
+        QRectF layer = QRectF(reactor.left() + 10, y - 5, reactor.width() - 20, 10);
+        painter->setBrush(QBrush(QColor(150, 120, 80)));
+        painter->drawRect(layer);
+    }
+    
+    // 标签
+    if (!m_name.isEmpty()) {
+        painter->setPen(Qt::black);
+        painter->drawText(reactor.adjusted(5, 5, -5, -5), Qt::AlignCenter, m_name);
+    }
+    
+    painter->restore();
+}
+
+// 除尘器绘制
+void GraphicElement::paintESPField(QPainter *painter, const QRectF &rect)
+{
+    painter->save();
+    
+    // 除尘器外壳
+    QRectF housing = rect.adjusted(rect.width() * 0.05, rect.height() * 0.1,
+                                  -rect.width() * 0.05, -rect.height() * 0.1);
+    painter->setBrush(QBrush(QColor(180, 180, 180)));
+    painter->setPen(QPen(Qt::black, 2));
+    painter->drawRect(housing);
+    
+    // 电场板
+    for (int i = 1; i <= 3; i++) {
+        qreal x = housing.left() + housing.width() * i / 4;
+        painter->setPen(QPen(Qt::blue, 3));
+        painter->drawLine(x, housing.top() + 10, x, housing.bottom() - 10);
+    }
+    
+    // 标签
+    if (!m_name.isEmpty()) {
+        painter->setPen(Qt::black);
+        painter->drawText(housing.adjusted(5, 5, -5, -5), Qt::AlignCenter, m_name);
+    }
+    
+    painter->restore();
+}
+
+// 储罐绘制（脱硫专用）
+void GraphicElement::paintStorageTank(QPainter *painter, const QRectF &rect)
+{
+    painter->save();
+    
+    // 储罐主体
+    QRectF tank = rect.adjusted(rect.width() * 0.1, rect.height() * 0.1,
+                               -rect.width() * 0.1, -rect.height() * 0.1);
+    painter->setBrush(QBrush(QColor(220, 220, 220)));
+    painter->setPen(QPen(Qt::black, 2));
+    painter->drawRoundedRect(tank, 5, 5);
+    
+    // 储罐顶部
+    QRectF top = QRectF(tank.left(), tank.top() - 10, tank.width(), 10);
+    painter->setBrush(QBrush(QColor(180, 180, 180)));
+    painter->drawEllipse(top);
+    
+    // 液位指示
+    qreal level = 0.6; // 60%液位
+    QRectF liquid = QRectF(tank.left() + 5, tank.top() + tank.height() * (1 - level),
+                          tank.width() - 10, tank.height() * level - 5);
+    painter->setBrush(QBrush(QColor(100, 150, 255, 150)));
+    painter->drawRect(liquid);
+    
+    // 标签
+    if (!m_name.isEmpty()) {
+        painter->setPen(Qt::black);
+        painter->drawText(rect.adjusted(5, 5, -5, -5), Qt::AlignCenter, m_name);
+    }
+    
+    painter->restore();
+}
+
+// 脱水系统绘制
+void GraphicElement::paintDewateringSystem(QPainter *painter, const QRectF &rect)
+{
+    painter->save();
+    
+    // 主机壳体
+    QRectF housing = rect.adjusted(rect.width() * 0.05, rect.height() * 0.2,
+                                  -rect.width() * 0.05, -rect.height() * 0.2);
+    painter->setBrush(QBrush(QColor(200, 200, 200)));
+    painter->setPen(QPen(Qt::black, 2));
+    painter->drawRect(housing);
+    
+    // 滤带
+    for (int i = 0; i < 3; i++) {
+        qreal x = housing.left() + housing.width() * (i + 1) / 4;
+        painter->setPen(QPen(QColor(150, 100, 50), 3));
+        painter->drawLine(x, housing.top(), x, housing.bottom());
+    }
+    
+    // 标签
+    if (!m_name.isEmpty()) {
+        painter->setPen(Qt::black);
+        painter->drawText(rect.adjusted(5, 5, -5, -5), Qt::AlignCenter, m_name);
+    }
+    
+    painter->restore();
+}
+
+// 增压风机绘制
+void GraphicElement::paintBoosterFan(QPainter *painter, const QRectF &rect)
+{
+    painter->save();
+    
+    // 风机外壳
+    QRectF housing = rect.adjusted(rect.width() * 0.1, rect.height() * 0.1,
+                                  -rect.width() * 0.1, -rect.height() * 0.1);
+    painter->setBrush(QBrush(QColor(160, 160, 160)));
+    painter->setPen(QPen(Qt::black, 2));
+    painter->drawEllipse(housing);
+    
+    // 叶轮
+    QPointF center = housing.center();
+    qreal radius = housing.width() * 0.3;
+    for (int i = 0; i < 6; i++) {
+        qreal angle = i * 60 * M_PI / 180;
+        QPointF blade1(center.x() + radius * cos(angle), center.y() + radius * sin(angle));
+        QPointF blade2(center.x() + radius * 0.5 * cos(angle + M_PI/3), 
+                      center.y() + radius * 0.5 * sin(angle + M_PI/3));
+        painter->setPen(QPen(Qt::blue, 2));
+        painter->drawLine(center, blade1);
+    }
+    
+    // 标签
+    if (!m_name.isEmpty()) {
+        painter->setPen(Qt::black);
+        painter->drawText(rect.adjusted(2, 2, -2, -2), Qt::AlignBottom | Qt::AlignCenter, m_name);
+    }
+    
+    painter->restore();
+}
+
+// 再循环泵绘制（类似循环泵但颜色不同）
+void GraphicElement::paintRecirculationPump(QPainter *painter, const QRectF &rect)
+{
+    painter->save();
+    
+    // 泵体（圆形） - 绿色系
+    QRectF body = rect.adjusted(rect.width() * 0.15, rect.height() * 0.15,
+                               -rect.width() * 0.15, -rect.height() * 0.15);
+    painter->setBrush(QBrush(QColor(100, 200, 150)));
+    painter->setPen(QPen(Qt::black, 2));
+    painter->drawEllipse(body);
+    
+    // 叶轮
+    painter->setBrush(QBrush(QColor(50, 150, 100)));
+    QRectF impeller = body.adjusted(body.width() * 0.3, body.height() * 0.3,
+                                   -body.width() * 0.3, -body.height() * 0.3);
+    painter->drawEllipse(impeller);
+    
+    // 标签
+    if (!m_name.isEmpty()) {
+        painter->setPen(Qt::black);
+        painter->drawText(rect.adjusted(2, 2, -2, -2), Qt::AlignBottom | Qt::AlignCenter, m_name);
+    }
+    
+    painter->restore();
+}

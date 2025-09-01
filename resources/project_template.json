@@ -1,0 +1,238 @@
+{
+    "project": {
+        "name": "Industrial SCADA Project",
+        "version": "1.0.0",
+        "description": "工业组态监控项目模板",
+        "created": "2025-06-14T00:00:00Z",
+        "modified": "2025-06-14T00:00:00Z",
+        "author": "SCADA Designer"
+    },
+    "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "backgroundColor": "#2b2b2b",
+        "gridSize": 10,
+        "snapToGrid": true,
+        "showGrid": true
+    },
+    "dataSources": [
+        {
+            "id": "modbus_device_1",
+            "name": "主控制器",
+            "type": "ModbusTCP",
+            "host": "192.168.1.100",
+            "port": 502,
+            "deviceId": 1,
+            "enabled": true
+        }
+    ],
+    "dataPoints": [
+        {
+            "tagName": "Tank_Level",
+            "address": "40001",
+            "dataType": "float",
+            "description": "储罐液位",
+            "unit": "m",
+            "minValue": 0,
+            "maxValue": 10,
+            "enabled": true
+        },
+        {
+            "tagName": "Pump_Status",
+            "address": "10001",
+            "dataType": "bool",
+            "description": "泵运行状态",
+            "enabled": true
+        },
+        {
+            "tagName": "Temperature",
+            "address": "40002",
+            "dataType": "float",
+            "description": "温度",
+            "unit": "°C",
+            "minValue": -50,
+            "maxValue": 150,
+            "enabled": true
+        }
+    ],
+    "elements": [
+        {
+            "id": "tank_1",
+            "type": "Tank",
+            "position": {
+                "x": 200,
+                "y": 200
+            },
+            "size": {
+                "width": 100,
+                "height": 150
+            },
+            "properties": {
+                "fillColor": "#4a90e2",
+                "strokeColor": "#2c5aa0",
+                "strokeWidth": 2
+            },
+            "dataBindings": [
+                {
+                    "property": "fillLevel",
+                    "source": "Tank_Level",
+                    "type": "DataPoint"
+                }
+            ],
+            "animations": [
+                {
+                    "type": "ColorChange",
+                    "triggerProperty": "Tank_Level",
+                    "conditions": [
+                        {
+                            "value": 8,
+                            "color": "#e74c3c",
+                            "operator": ">"
+                        },
+                        {
+                            "value": 2,
+                            "color": "#f39c12",
+                            "operator": "<"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "pump_1",
+            "type": "Motor",
+            "position": {
+                "x": 100,
+                "y": 400
+            },
+            "size": {
+                "width": 80,
+                "height": 80
+            },
+            "properties": {
+                "color": "#27ae60"
+            },
+            "dataBindings": [
+                {
+                    "property": "running",
+                    "source": "Pump_Status",
+                    "type": "DataPoint"
+                }
+            ],
+            "animations": [
+                {
+                    "type": "Rotation",
+                    "triggerProperty": "Pump_Status",
+                    "speed": 360,
+                    "direction": "clockwise"
+                }
+            ]
+        },
+        {
+            "id": "temp_gauge",
+            "type": "Gauge",
+            "position": {
+                "x": 400,
+                "y": 200
+            },
+            "size": {
+                "width": 120,
+                "height": 120
+            },
+            "properties": {
+                "minValue": -50,
+                "maxValue": 150,
+                "unit": "°C",
+                "majorTicks": 10,
+                "minorTicks": 5,
+                "needleColor": "#e74c3c",
+                "scaleColor": "#34495e"
+            },
+            "dataBindings": [
+                {
+                    "property": "value",
+                    "source": "Temperature",
+                    "type": "DataPoint"
+                }
+            ]
+        },
+        {
+            "id": "trend_chart",
+            "type": "Trend",
+            "position": {
+                "x": 600,
+                "y": 200
+            },
+            "size": {
+                "width": 400,
+                "height": 200
+            },
+            "properties": {
+                "timeRange": 3600,
+                "backgroundColor": "#2c3e50",
+                "gridColor": "#7f8c8d",
+                "seriesColors": [
+                    "#3498db",
+                    "#e74c3c",
+                    "#2ecc71"
+                ]
+            },
+            "dataSeries": [
+                {
+                    "name": "液位",
+                    "tagName": "Tank_Level",
+                    "color": "#3498db",
+                    "lineWidth": 2
+                },
+                {
+                    "name": "温度",
+                    "tagName": "Temperature",
+                    "color": "#e74c3c",
+                    "lineWidth": 2
+                }
+            ]
+        }
+    ],
+    "alarms": [
+        {
+            "id": "high_level_alarm",
+            "tagName": "Tank_Level",
+            "type": "HighAlarm",
+            "threshold": 8.5,
+            "severity": "Major",
+            "description": "储罐液位过高",
+            "enabled": true
+        },
+        {
+            "id": "low_level_alarm",
+            "tagName": "Tank_Level",
+            "type": "LowAlarm",
+            "threshold": 1.5,
+            "severity": "Minor",
+            "description": "储罐液位过低",
+            "enabled": true
+        },
+        {
+            "id": "pump_failure_alarm",
+            "tagName": "Pump_Status",
+            "type": "StateAlarm",
+            "triggerValue": false,
+            "severity": "Critical",
+            "description": "泵故障停止",
+            "enabled": true
+        }
+    ],
+    "scripts": [
+        {
+            "id": "level_control",
+            "name": "液位控制脚本",
+            "type": "Python",
+            "filePath": "./scripts/level_control.py",
+            "enabled": true,
+            "schedule": {
+                "type": "interval",
+                "value": 5
+            }
+        }
+    ]
+}

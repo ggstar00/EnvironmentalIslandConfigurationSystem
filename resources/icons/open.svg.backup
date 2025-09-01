@@ -1,0 +1,15 @@
+&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;!-- 打开文件图标 --&gt;
+  &lt;g stroke="#333" stroke-width="1" fill="none"&gt;
+    &lt;!-- 文件夹 --&gt;
+    &lt;rect x="2" y="5" width="12" height="9" fill="#FFE6B3" stroke="#CC8800" rx="1"/&gt;
+    &lt;rect x="2" y="3" width="6" height="2" fill="#FFE6B3" stroke="#CC8800" rx="1"/&gt;
+    
+    &lt;!-- 箭头 --&gt;
+    &lt;g stroke="#0066CC" stroke-width="1.5"&gt;
+      &lt;line x1="6" y1="8" x2="10" y2="8"/&gt;
+      &lt;polygon points="9,7 10,8 9,9" fill="#0066CC"/&gt;
+    &lt;/g&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;

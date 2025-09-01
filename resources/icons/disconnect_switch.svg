@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="switchGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f3e5f5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7b1fa2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 隔离开关主体 -->
+  <rect x="25" y="30" width="50" height="40" rx="5" fill="url(#switchGrad)" stroke="#4a148c" stroke-width="2"/>
+  
+  <!-- 刀闸 (开启状态) -->
+  <rect x="30" y="35" width="15" height="3" fill="#666" stroke="#333" stroke-width="1" transform="rotate(30 37.5 36.5)"/>
+  <rect x="55" y="35" width="15" height="3" fill="#666" stroke="#333" stroke-width="1" transform="rotate(-30 62.5 36.5)"/>
+  
+  <!-- 固定触点 -->
+  <circle cx="35" cy="45" r="3" fill="#ff9800" stroke="#e65100" stroke-width="1"/>
+  <circle cx="65" cy="45" r="3" fill="#ff9800" stroke="#e65100" stroke-width="1"/>
+  
+  <!-- 绝缘子 -->
+  <rect x="32" y="50" width="6" height="15" fill="#e0e0e0" stroke="#666" stroke-width="1"/>
+  <rect x="62" y="50" width="6" height="15" fill="#e0e0e0" stroke="#666" stroke-width="1"/>
+  
+  <!-- 操作手柄 -->
+  <rect x="40" y="15" width="20" height="8" rx="4" fill="#666" stroke="#333" stroke-width="1"/>
+  <circle cx="50" cy="19" r="2" fill="#4caf50"/>
+  
+  <!-- 机械连接 -->
+  <path d="M 50 23 L 50 35" stroke="#666" stroke-width="2" fill="none"/>
+  <path d="M 50 35 L 37.5 36.5" stroke="#666" stroke-width="1" fill="none"/>
+  <path d="M 50 35 L 62.5 36.5" stroke="#666" stroke-width="1" fill="none"/>
+  
+  <!-- 输入端子 -->
+  <rect x="10" y="42" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="17" y="46" text-anchor="middle" font-size="5" fill="#fff">L</text>
+  
+  <!-- 输出端子 -->
+  <rect x="75" y="42" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="82" y="46" text-anchor="middle" font-size="5" fill="#fff">T</text>
+  
+  <!-- 状态指示 -->
+  <text x="20" y="25" font-size="8" fill="#4caf50">分</text>
+  <text x="75" y="25" font-size="8" fill="#f44336">合</text>
+  
+  <!-- 警告标识 -->
+  <polygon points="80,15 90,15 85,25" fill="#f44336" stroke="#c62828" stroke-width="1"/>
+  <text x="85" y="22" text-anchor="middle" font-size="8" fill="#fff">!</text>
+  
+  <!-- 接地标识 -->
+  <path d="M 50 70 L 50 80 M 45 75 L 55 75 M 46 78 L 54 78 M 47 81 L 53 81" stroke="#4caf50" stroke-width="2"/>
+  
+  <text x="50" y="95" text-anchor="middle" font-size="8" fill="#333">隔离开关</text>
+</svg>

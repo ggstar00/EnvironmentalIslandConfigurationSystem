@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="ballGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e1f5fe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#03a9f4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 阀体 -->
+  <circle cx="50" cy="55" r="22" fill="url(#ballGrad)" stroke="#0277bd" stroke-width="2"/>
+  
+  <!-- 进料管 -->
+  <rect x="10" y="52" width="18" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 出料管 -->
+  <rect x="72" y="52" width="18" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 球体 -->
+  <circle cx="50" cy="55" r="12" fill="#ffeb3b" stroke="#f57c00" stroke-width="2"/>
+  
+  <!-- 球体通孔 (开启状态) -->
+  <rect x="43" y="53" width="14" height="4" fill="#03a9f4"/>
+  
+  <!-- 阀杆 -->
+  <rect x="48" y="25" width="4" height="18" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 手柄 -->
+  <rect x="40" y="20" width="20" height="8" rx="4" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 开关位置指示 -->
+  <text x="35" y="15" font-size="8" fill="#4caf50">开</text>
+  <path d="M 45 10 Q 50 5 55 10" stroke="#4caf50" stroke-width="2" fill="none"/>
+  
+  <!-- 扭矩指示 -->
+  <path d="M 65 35 A 8 8 0 0 1 65 50" stroke="#ff6b35" stroke-width="2" fill="none"/>
+  <text x="75" y="45" font-size="6" fill="#333">25Nm</text>
+  
+  <!-- 密封圈 -->
+  <circle cx="50" cy="55" r="17" fill="none" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+  
+  <text x="50" y="90" text-anchor="middle" font-size="8" fill="#333">球阀</text>
+</svg>

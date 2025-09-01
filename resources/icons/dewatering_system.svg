@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <!-- 石膏脱水系统 -->
+  <g stroke="#333" stroke-width="2" fill="none">
+    <!-- 主体容器 -->
+    <rect x="8" y="12" width="32" height="24" rx="2" fill="#E8F4FF" stroke="#0066CC"/>
+    
+    <!-- 脱水设备内部结构 -->
+    <line x1="12" y1="16" x2="36" y2="16" stroke="#666"/>
+    <line x1="12" y1="20" x2="36" y2="20" stroke="#666"/>
+    <line x1="12" y1="24" x2="36" y2="24" stroke="#666"/>
+    <line x1="12" y1="28" x2="36" y2="28" stroke="#666"/>
+    <line x1="12" y1="32" x2="36" y2="32" stroke="#666"/>
+    
+    <!-- 输入管道 -->
+    <line x1="4" y1="18" x2="8" y2="18" stroke="#0066CC" stroke-width="3"/>
+    <polygon points="2,16 2,20 6,18" fill="#0066CC"/>
+    
+    <!-- 输出管道 -->
+    <line x1="40" y1="30" x2="44" y2="30" stroke="#0066CC" stroke-width="3"/>
+    <polygon points="42,28 42,32 46,30" fill="#0066CC"/>
+    
+    <!-- 底部排水口 -->
+    <line x1="24" y1="36" x2="24" y2="42" stroke="#0066CC" stroke-width="3"/>
+    <polygon points="22,40 26,40 24,44" fill="#0066CC"/>
+    
+    <!-- 标识文字 -->
+    <text x="24" y="26" text-anchor="middle" font-family="Arial" font-size="8" fill="#333">脱水</text>
+  </g>
+</svg>

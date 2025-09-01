@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#333" stroke-width="2" fill="#FFFF99">
+    <!-- 阀门菱形主体 -->
+    <polygon points="24,8 40,24 24,40 8,24"/>
+    <!-- 阀门中心 -->
+    <circle cx="24" cy="24" r="4" fill="#333"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="tankGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0f0f0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#cccccc;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 储罐主体 -->
+  <ellipse cx="50" cy="85" rx="35" ry="8" fill="#999"/>
+  <rect x="15" y="25" width="70" height="60" fill="url(#tankGrad)" stroke="#666" stroke-width="2"/>
+  <ellipse cx="50" cy="25" rx="35" ry="8" fill="#e6e6e6" stroke="#666" stroke-width="2"/>
+  
+  <!-- 人孔 -->
+  <circle cx="50" cy="20" r="4" fill="#333" stroke="#000" stroke-width="1"/>
+  
+  <!-- 进料管 -->
+  <rect x="10" y="45" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 出料管 -->
+  <rect x="75" y="70" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 液位计 -->
+  <rect x="85" y="30" width="3" height="50" fill="#ff6b35" stroke="#333" stroke-width="1"/>
+  <rect x="83" y="25" width="7" height="5" fill="#333"/>
+  
+  <!-- 支架 -->
+  <rect x="20" y="80" width="4" height="15" fill="#666"/>
+  <rect x="76" y="80" width="4" height="15" fill="#666"/>
+  <rect x="18" y="93" width="64" height="3" fill="#666"/>
+  
+  <text x="50" y="10" text-anchor="middle" font-size="8" fill="#333">储罐</text>
+</svg>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="safetyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fff3e0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff9800;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 阀体主体 -->
+  <polygon points="35,45 65,45 60,65 40,65" fill="url(#safetyGrad)" stroke="#e65100" stroke-width="2"/>
+  
+  <!-- 进料管 -->
+  <rect x="15" y="52" width="20" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 排放管 -->
+  <rect x="47" y="25" width="6" height="20" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 弹簧外壳 -->
+  <rect x="45" y="10" width="10" height="15" fill="#ccc" stroke="#666" stroke-width="1"/>
+  
+  <!-- 弹簧 -->
+  <path d="M 50 12 Q 47 14 50 16 Q 53 18 50 20 Q 47 22 50 24" 
+        stroke="#333" stroke-width="2" fill="none"/>
+  
+  <!-- 压力设定螺钉 -->
+  <circle cx="50" cy="8" r="4" fill="#666" stroke="#333" stroke-width="1"/>
+  <path d="M 48 8 L 52 8 M 50 6 L 50 10" stroke="#fff" stroke-width="1"/>
+  
+  <!-- 阀盘 -->
+  <circle cx="50" cy="55" r="6" fill="#ff5722" stroke="#d84315" stroke-width="2"/>
+  
+  <!-- 安全警告标识 -->
+  <polygon points="75,25 85,25 80,35" fill="#f44336" stroke="#c62828" stroke-width="1"/>
+  <text x="80" y="32" text-anchor="middle" font-size="8" fill="#fff">!</text>
+  
+  <!-- 压力指示 -->
+  <text x="20" y="45" font-size="8" fill="#333">设定压力</text>
+  <text x="20" y="80" font-size="8" fill="#f44336">0.8 MPa</text>
+  
+  <text x="50" y="90" text-anchor="middle" font-size="8" fill="#333">安全阀</text>
+</svg>

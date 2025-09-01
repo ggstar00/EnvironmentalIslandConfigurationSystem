@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="damperGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8eaf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3f51b5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 风管 -->
+  <rect x="20" y="45" width="60" height="20" fill="url(#damperGrad)" stroke="#1a237e" stroke-width="2"/>
+  
+  <!-- 挡板叶片 (多叶片式) -->
+  <rect x="25" y="47" width="50" height="3" fill="#ff9800" stroke="#e65100" stroke-width="1" transform="rotate(20 50 48.5)"/>
+  <rect x="25" y="52" width="50" height="3" fill="#ff9800" stroke="#e65100" stroke-width="1" transform="rotate(20 50 53.5)"/>
+  <rect x="25" y="57" width="50" height="3" fill="#ff9800" stroke="#e65100" stroke-width="1" transform="rotate(20 50 58.5)"/>
+  <rect x="25" y="62" width="50" height="3" fill="#ff9800" stroke="#e65100" stroke-width="1" transform="rotate(20 50 63.5)"/>
+  
+  <!-- 传动轴 -->
+  <circle cx="25" cy="55" r="3" fill="#666" stroke="#333" stroke-width="1"/>
+  <circle cx="75" cy="55" r="3" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 执行器 -->
+  <rect x="15" y="25" width="15" height="20" fill="#666" stroke="#333" stroke-width="1"/>
+  <rect x="17" y="30" width="11" height="10" fill="#ffeb3b" stroke="#f57c00" stroke-width="1"/>
+  
+  <!-- 控制信号 -->
+  <path d="M 22 20 Q 10 15 5 25" stroke="#ff5722" stroke-width="2" fill="none"/>
+  <rect x="2" y="22" width="8" height="6" fill="#ff5722" stroke="#d84315" stroke-width="1"/>
+  <text x="6" y="20" text-anchor="middle" font-size="5" fill="#333">控制</text>
+  
+  <!-- 开度指示 -->
+  <text x="85" y="50" font-size="8" fill="#333">开度</text>
+  <text x="85" y="60" font-size="8" fill="#2196f3">45%</text>
+  
+  <!-- 气流方向 -->
+  <polygon points="35,35 45,30 45,40" fill="#2196f3"/>
+  <text x="40" y="25" text-anchor="middle" font-size="6" fill="#2196f3">气流</text>
+  
+  <text x="50" y="85" text-anchor="middle" font-size="8" fill="#333">调节挡板</text>
+</svg>

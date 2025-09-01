@@ -1,0 +1,213 @@
+# 访问修饰符偏移量
+#AccessModifierOffset: 2
+
+# 在打开括号后对齐
+AlignAfterOpenBracket: Align
+
+# 不对齐连续的赋值语句
+AlignConsecutiveAssignments: false
+
+# 不对齐连续的位域
+#AlignConsecutiveBitFields: false
+
+# 不对齐连续的声明
+AlignConsecutiveDeclarations: false
+
+# 不对齐连续的宏
+AlignConsecutiveMacros: false
+
+# 对齐转义换行符到右边
+AlignEscapedNewlines: Right
+
+# 不对齐操作数
+#AlignOperands: AlignAfterOperator
+
+# 对齐尾随注释
+AlignTrailingComments: true
+
+# 不允许所有参数在下一行
+AllowAllArgumentsOnNextLine: false
+
+# 不允许所有构造函数初始化器在下一行
+AllowAllConstructorInitializersOnNextLine: false
+
+# 不允许所有声明的参数在下一行
+AllowAllParametersOfDeclarationOnNextLine: false
+
+# 允许空的短代码块在单行
+AllowShortBlocksOnASingleLine: Empty
+
+# 不允许短的 case 标签在单行
+AllowShortCaseLabelsOnASingleLine: false
+
+# 不允许短的枚举在单行
+#AllowShortEnumsOnASingleLine: true
+
+# 允许空的短函数在单行
+AllowShortFunctionsOnASingleLine: Empty
+
+# 不允许短的 if 语句在单行
+AllowShortIfStatementsOnASingleLine: Never
+
+# 允许空的短 lambda 表达式在单行
+AllowShortLambdasOnASingleLine: Empty
+
+# 不允许短的循环在单行
+AllowShortLoopsOnASingleLine: false
+
+# 在返回类型后不换行
+AlwaysBreakAfterReturnType: None
+
+# 在多行字符串之前不换行
+AlwaysBreakBeforeMultilineStrings: false
+
+# 总是换行模板声明
+AlwaysBreakTemplateDeclarations: Yes
+
+# 不打包参数
+BinPackArguments: false
+
+# 不打包参数
+BinPackParameters: false
+
+# 位域冒号间距
+#BitFieldColonSpacing: Both
+
+# 在大括号之前换行的风格
+BreakBeforeBraces: Custom # or Allman
+
+# 大括号换行规则
+BraceWrapping:
+  AfterCaseLabel: true
+  AfterClass: true
+  AfterControlStatement: Always
+  AfterEnum: true
+  AfterFunction: true
+  AfterNamespace: false
+  AfterStruct: true
+  AfterUnion: true
+  AfterExternBlock: false
+  BeforeCatch: true
+  BeforeElse: true
+  #BeforeLambdaBody: false
+  #BeforeWhile: false
+  SplitEmptyFunction: false
+  SplitEmptyRecord: false
+  SplitEmptyNamespace: false
+
+# 在三元运算符之前换行
+BreakBeforeTernaryOperators: true
+
+# 在构造函数初始化器之前换行
+BreakConstructorInitializers: BeforeComma
+
+# 不换行字符串字面量
+BreakStringLiterals: false
+
+# 列限制
+ColumnLimit: 0
+
+# 不使用紧凑命名空间
+CompactNamespaces: false
+
+# 构造函数初始化器缩进宽度
+ConstructorInitializerIndentWidth: 2
+
+# 使用 C++11 大括号列表风格
+Cpp11BracedListStyle: true
+
+# 指针对齐方式
+PointerAlignment: Left
+
+# 修复命名空间注释
+FixNamespaceComments: true
+
+# 保留包含块
+IncludeBlocks: Preserve
+
+# 缩进 case 标签
+IndentCaseLabels: true
+
+# 在哈希符号之前缩进预处理指令
+IndentPPDirectives: BeforeHash
+
+# 缩进宽度
+IndentWidth: 4
+
+# 在块开始时不保留空行
+KeepEmptyLinesAtTheStartOfBlocks: false
+
+# 保留的最大空行数
+MaxEmptyLinesToKeep: 1
+
+# 命名空间缩进方式
+NamespaceIndentation: None
+
+# 不重新排版注释
+ReflowComments: false
+
+# 排序包含文件
+SortIncludes: true
+
+# 排序 using 声明
+SortUsingDeclarations: true
+
+# 在 C 风格强制转换后不加空格
+SpaceAfterCStyleCast: false
+
+# 在逻辑非运算符后不加空格
+SpaceAfterLogicalNot: false
+
+# 在模板关键字后不加空格
+SpaceAfterTemplateKeyword: false
+
+# 在赋值运算符之前加空格
+SpaceBeforeAssignmentOperators: true
+
+# 在 C++11 大括号列表之前不加空格
+SpaceBeforeCpp11BracedList: false
+
+# 在控制语句的括号之前加空格
+SpaceBeforeParens: ControlStatements
+
+# 在基于范围的 for 循环的冒号之前加空格
+SpaceBeforeRangeBasedForLoopColon: true
+
+# 在方括号之前不加空格
+SpaceBeforeSquareBrackets: false
+
+# 在空块中不加空格
+SpaceInEmptyBlock: false
+
+# 在空括号中不加空格
+SpaceInEmptyParentheses: false
+
+# 尾随注释前的空格数
+SpacesBeforeTrailingComments: 2
+
+# 在尖括号中不加空格
+SpacesInAngles: false
+
+# 在 C 风格强制转换的括号中不加空格
+SpacesInCStyleCastParentheses: false
+
+# 在条件语句中不加空格
+SpacesInConditionalStatement: false
+
+# 在容器字面量中不加空格
+SpacesInContainerLiterals: false
+
+# 在括号中不加空格
+SpacesInParentheses: false
+
+# 在方括号中不加空格
+SpacesInSquareBrackets: false
+
+# 使用的标准
+Standard: c++11
+
+# 制表符宽度
+TabWidth: 4
+
+# 不使用制表符
+UseTab: Never

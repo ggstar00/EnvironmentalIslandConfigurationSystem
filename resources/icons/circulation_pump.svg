@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circulation Pump -->
+  <defs>
+    <radialGradient id="pumpGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DAA520;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Pump casing -->
+  <circle cx="32" cy="32" r="20" fill="url(#pumpGrad)" stroke="#B8860B" stroke-width="2"/>
+  
+  <!-- Impeller -->
+  <circle cx="32" cy="32" r="12" fill="#E6C200" stroke="#B8860B" stroke-width="1"/>
+  
+  <!-- Impeller blades -->
+  <path d="M32,20 L32,44 M20,32 L44,32 M24,24 L40,40 M40,24 L24,40" stroke="#B8860B" stroke-width="2"/>
+  
+  <!-- Inlet pipe -->
+  <rect x="8" y="28" width="12" height="8" fill="#A0A0A0" stroke="#606060" stroke-width="1" rx="4"/>
+  <polygon points="8,32 4,28 4,36" fill="#A0A0A0" stroke="#606060" stroke-width="1"/>
+  
+  <!-- Outlet pipe -->
+  <rect x="44" y="28" width="12" height="8" fill="#A0A0A0" stroke="#606060" stroke-width="1" rx="4"/>
+  <polygon points="56,32 60,28 60,36" fill="#A0A0A0" stroke="#606060" stroke-width="1"/>
+  
+  <!-- Motor connection -->
+  <rect x="26" y="6" width="12" height="8" fill="#909090" stroke="#606060" stroke-width="1" rx="2"/>
+  
+  <!-- Base -->
+  <rect x="22" y="50" width="20" height="6" fill="#808080" stroke="#606060" stroke-width="1" rx="1"/>
+  
+  <!-- Pump label -->
+  <text x="32" y="60" font-family="Arial" font-size="7" text-anchor="middle" fill="#404040">PUMP</text>
+</svg>

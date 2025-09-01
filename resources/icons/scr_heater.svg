@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+    <!-- SCR加热器图标 -->
+    <!-- 加热器主体 -->
+    <rect x="10" y="15" width="28" height="18" rx="2" fill="#FF6B35" stroke="#D32F2F" stroke-width="2"/>
+    
+    <!-- 电热元件 -->
+    <path d="M14 20 Q18 18, 22 20 Q26 22, 30 20 Q34 18, 38 20" 
+          stroke="#FFD700" stroke-width="2" fill="none"/>
+    <path d="M14 24 Q18 22, 22 24 Q26 26, 30 24 Q34 22, 38 24" 
+          stroke="#FFD700" stroke-width="2" fill="none"/>
+    <path d="M14 28 Q18 26, 22 28 Q26 30, 30 28 Q34 26, 38 28" 
+          stroke="#FFD700" stroke-width="2" fill="none"/>
+    
+    <!-- 温度传感器 -->
+    <circle cx="40" cy="12" r="3" fill="#4CAF50"/>
+    <line x1="37" y1="12" x2="43" y2="12" stroke="#2E7D32" stroke-width="2"/>
+    <line x1="40" y1="9" x2="40" y2="15" stroke="#2E7D32" stroke-width="2"/>
+    
+    <!-- 连接管道 -->
+    <rect x="6" y="22" width="8" height="4" fill="#9E9E9E"/>
+    <rect x="34" y="22" width="8" height="4" fill="#9E9E9E"/>
+    
+    <!-- 控制线缆 -->
+    <path d="M24 8 L24 15" stroke="#1976D2" stroke-width="2"/>
+    <circle cx="24" cy="6" r="2" fill="#1976D2"/>
+</svg>

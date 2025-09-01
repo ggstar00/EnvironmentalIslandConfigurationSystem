@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- 专业冷却塔SVG图标 -->
+  
+  <!-- 塔体基础 -->
+  <rect x="20" y="35" width="24" height="20" fill="#E0E0E0" stroke="#9E9E9E" stroke-width="2"/>
+  
+  <!-- 塔体上部 -->
+  <polygon points="18,35 46,35 42,20 22,20" fill="#BDBDBD" stroke="#757575" stroke-width="2"/>
+  
+  <!-- 进水管 -->
+  <rect x="8" y="40" width="12" height="4" fill="#2196F3" stroke="#1565C0" stroke-width="1"/>
+  <circle cx="14" cy="42" r="1" fill="#64B5F6"/>
+  
+  <!-- 出水管 -->
+  <rect x="44" y="48" width="12" height="4" fill="#2196F3" stroke="#1565C0" stroke-width="1"/>
+  <circle cx="50" cy="50" r="1" fill="#64B5F6"/>
+  
+  <!-- 冷却填料 -->
+  <rect x="22" y="38" width="20" height="2" fill="#4CAF50" stroke="#2E7D32" stroke-width="0.5"/>
+  <rect x="22" y="42" width="20" height="2" fill="#4CAF50" stroke="#2E7D32" stroke-width="0.5"/>
+  <rect x="22" y="46" width="20" height="2" fill="#4CAF50" stroke="#2E7D32" stroke-width="0.5"/>
+  <rect x="22" y="50" width="20" height="2" fill="#4CAF50" stroke="#2E7D32" stroke-width="0.5"/>
+  
+  <!-- 风机 -->
+  <circle cx="32" cy="27" r="6" fill="#FFF" stroke="#333" stroke-width="1"/>
+  <circle cx="32" cy="27" r="4" fill="#E0E0E0"/>
+  <path d="M 29 27 L 35 27 M 32 24 L 32 30" stroke="#333" stroke-width="1"/>
+  
+  <!-- 蒸汽 -->
+  <circle cx="28" cy="15" r="2" fill="#E3F2FD" opacity="0.7"/>
+  <circle cx="32" cy="12" r="2.5" fill="#E3F2FD" opacity="0.7"/>
+  <circle cx="36" cy="15" r="2" fill="#E3F2FD" opacity="0.7"/>
+  <circle cx="30" cy="8" r="1.5" fill="#E3F2FD" opacity="0.7"/>
+  <circle cx="34" cy="8" r="1.5" fill="#E3F2FD" opacity="0.7"/>
+  
+  <!-- 水滴效果 -->
+  <circle cx="26" cy="32" r="0.5" fill="#2196F3" opacity="0.6"/>
+  <circle cx="38" cy="32" r="0.5" fill="#2196F3" opacity="0.6"/>
+  <circle cx="30" cy="33" r="0.5" fill="#2196F3" opacity="0.6"/>
+  <circle cx="34" cy="33" r="0.5" fill="#2196F3" opacity="0.6"/>
+  
+  <!-- 基础 -->
+  <rect x="16" y="55" width="32" height="4" fill="#795548" stroke="#5D4037" stroke-width="1"/>
+  
+  <!-- 标识 -->
+  <text x="32" y="62" font-family="Arial" font-size="8" fill="#333" text-anchor="middle">冷却塔</text>
+</svg>

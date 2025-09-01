@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <!-- 按钮 -->
+  <g stroke="#333" stroke-width="2" fill="none">
+    <rect x="8" y="16" width="32" height="16" fill="#E8E8E8" stroke="#666" rx="4"/>
+    
+    <!-- 3D效果 -->
+    <line x1="8" y1="16" x2="40" y2="16" stroke="#FFF" stroke-width="1"/>
+    <line x1="8" y1="16" x2="8" y2="32" stroke="#FFF" stroke-width="1"/>
+    <line x1="40" y1="16" x2="40" y2="32" stroke="#AAA" stroke-width="1"/>
+    <line x1="8" y1="32" x2="40" y2="32" stroke="#AAA" stroke-width="1"/>
+    
+    <!-- 文字 -->
+    <text x="24" y="27" text-anchor="middle" font-family="Arial" font-size="10" fill="#333">按钮</text>
+  </g>
+</svg>

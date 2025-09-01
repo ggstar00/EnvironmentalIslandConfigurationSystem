@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="reliefGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffebee;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f44336;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 阀体 -->
+  <polygon points="30,45 70,45 65,65 35,65" fill="url(#reliefGrad)" stroke="#c62828" stroke-width="2"/>
+  
+  <!-- 进料管 -->
+  <rect x="10" y="52" width="20" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 排放管 -->
+  <rect x="47" y="25" width="6" height="20" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 先导阀 -->
+  <rect x="60" y="35" width="15" height="10" fill="#ffeb3b" stroke="#f57c00" stroke-width="1"/>
+  <circle cx="67" cy="40" r="3" fill="#f44336"/>
+  
+  <!-- 主阀盘 -->
+  <circle cx="50" cy="55" r="8" fill="#ff9800" stroke="#e65100" stroke-width="2"/>
+  
+  <!-- 弹簧 -->
+  <path d="M 50 20 Q 47 22 50 24 Q 53 26 50 28 Q 47 30 50 32 Q 53 34 50 36 Q 47 38 50 40" 
+        stroke="#333" stroke-width="2" fill="none"/>
+  
+  <!-- 设定压力调节 -->
+  <circle cx="50" cy="15" r="5" fill="#666" stroke="#333" stroke-width="1"/>
+  <path d="M 47 15 L 53 15 M 50 12 L 50 18" stroke="#fff" stroke-width="1"/>
+  
+  <!-- 压力指示表 -->
+  <circle cx="80" cy="50" r="8" fill="#fff" stroke="#333" stroke-width="1"/>
+  <path d="M 76 50 L 80 46 L 84 50" stroke="#f44336" stroke-width="1" fill="none"/>
+  <text x="80" y="64" text-anchor="middle" font-size="6" fill="#333">1.2MPa</text>
+  
+  <!-- 泄放标识 -->
+  <polygon points="15,25 25,25 20,35" fill="#f44336"/>
+  <text x="20" y="32" text-anchor="middle" font-size="8" fill="#fff">!</text>
+  
+  <text x="50" y="85" text-anchor="middle" font-size="8" fill="#333">泄压阀</text>
+</svg>

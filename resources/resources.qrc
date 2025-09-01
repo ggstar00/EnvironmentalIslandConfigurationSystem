@@ -1,0 +1,136 @@
+<RCC>
+    <qresource prefix="/">
+        <!-- 脱硫设备图标 -->
+        <file>icons/fgd_tower.svg</file>
+        <file>icons/circulation_pump.svg</file>
+        <file>icons/storage_tank.svg</file>
+        <file>icons/dewatering_system.svg</file>
+        <file>icons/booster_fan.svg</file>
+        <file>icons/oxidation_tank.svg</file>
+        <file>icons/recirculation_pump.svg</file>
+        <file>icons/mist_eliminator.svg</file>
+        <file>icons/agitator.svg</file>
+
+        <!-- 脱硝设备图标 -->
+        <file>icons/scr_reactor.svg</file>
+        <file>icons/ammonia_tank.svg</file>
+        <file>icons/catalyst_module.svg</file>
+        <file>icons/injection_grid.svg</file>
+        <file>icons/soot_blower.svg</file>
+        <file>icons/urea_tank.svg</file>
+        <file>icons/scr_heater.svg</file>
+        <file>icons/dosing_pump.svg</file>
+        <file>icons/dosing_pump_scr.svg</file>
+        <file>icons/mixing_tank.svg</file>
+
+        <!-- 除尘设备图标 -->
+        <file>icons/esp_field.svg</file>
+        <file>icons/esp.svg</file>
+        <file>icons/bag_filter.svg</file>
+        <file>icons/ash_hopper.svg</file>
+        <file>icons/ash_conveyor.svg</file>
+        <file>icons/dust_collector.svg</file>
+        <file>icons/cyclone_separator.svg</file>
+        <file>icons/wet_scrubber.svg</file>
+        <file>icons/filter_bag.svg</file>
+        <file>icons/pulse_valve.svg</file>
+        <file>icons/screw_conveyor.svg</file>
+        <file>icons/spray_grid.svg</file>
+        <file>icons/conveyor.svg</file>
+
+        <!-- 监测仪表图标 -->
+        <file>icons/so2_analyzer.svg</file>
+        <file>icons/nox_analyzer.svg</file>
+        <file>icons/dust_meter.svg</file>
+        <file>icons/dust_analyzer.svg</file>
+        <file>icons/flow_meter.svg</file>
+        <file>icons/pressure_gauge.svg</file>
+        <file>icons/temperature_meter.svg</file>
+        <file>icons/temperature_sensor.svg</file>
+        <file>icons/ph_meter.svg</file>
+        <file>icons/co_analyzer.svg</file>
+        <file>icons/o2_analyzer.svg</file>
+        <file>icons/opacity_meter.svg</file>
+        <file>icons/level_transmitter.svg</file>
+        <file>icons/dp_transmitter.svg</file>
+
+        <!-- 基本图形图标 -->
+        <file>icons/rectangle.svg</file>
+        <file>icons/circle.svg</file>
+        <file>icons/line.svg</file>
+        <file>icons/polygon.svg</file>
+
+        <!-- 控制元件图标 -->
+        <file>icons/button.svg</file>
+        <file>icons/label.svg</file>
+        <file>icons/input_field.svg</file>
+        <file>icons/slider.svg</file>
+        <file>icons/progress_bar.svg</file>
+        
+        <!-- 工业控制阀门图标 -->
+        <file>icons/control_valve.svg</file>
+        <file>icons/check_valve.svg</file>
+        <file>icons/safety_valve.svg</file>
+        <file>icons/gate_valve.svg</file>
+        <file>icons/ball_valve.svg</file>
+        <file>icons/butterfly_valve.svg</file>
+        <file>icons/relief_valve.svg</file>
+        <file>icons/damper.svg</file>
+        
+        <!-- 电气控制设备图标 -->
+        <file>icons/vfd.svg</file>
+        <file>icons/soft_starter.svg</file>
+        <file>icons/contactor.svg</file>
+        <file>icons/motor_starter.svg</file>
+        <file>icons/circuit_breaker.svg</file>
+        <file>icons/disconnect_switch.svg</file>
+        <file>icons/fuse_box.svg</file>
+
+        <!-- 连接元件图标 -->
+        <file>icons/pipe.svg</file>
+        <file>icons/valve.svg</file>
+        <file>icons/dampers.svg</file>
+        <file>icons/ductwork.svg</file>
+
+        <!-- 数据显示图标 -->
+        <file>icons/trend_chart.svg</file>
+        <file>icons/bar_chart.svg</file>
+        <file>icons/alarm_list.svg</file>
+        <file>icons/indicator.svg</file>
+
+        <!-- 公用系统图标 -->
+        <file>icons/air_compressor.svg</file>
+        <file>icons/cooling_tower.svg</file>
+        <file>icons/heat_exchanger.svg</file>
+        <file>icons/water_tank.svg</file>
+        <file>icons/steam_generator.svg</file>
+        <file>icons/waste_water_tank.svg</file>
+        <file>icons/clarifier.svg</file>
+        <file>icons/neutralization_tank.svg</file>
+        <file>icons/sludge_pump.svg</file>
+
+        <!-- 工艺设备图标 -->
+        <file>icons/chemical_reactor.svg</file>
+        <file>icons/gas_liquid_separator.svg</file>
+        <file>icons/process_filter.svg</file>
+        <file>icons/crystallizer.svg</file>
+        <file>icons/centrifuge.svg</file>
+        <file>icons/rotary_dryer.svg</file>
+
+        <!-- 电气设备图标 -->
+        <file>icons/transformer.svg</file>
+        <file>icons/mcc.svg</file>
+        <file>icons/switchgear.svg</file>
+        <file>icons/ups.svg</file>
+        <file>icons/generator.svg</file>
+
+        <!-- 工具栏图标 -->
+        <file>icons/new.svg</file>
+        <file>icons/open.svg</file>
+        <file>icons/save.svg</file>
+        <file>icons/undo.svg</file>
+        <file>icons/redo.svg</file>
+        <file>icons/arrow_right.svg</file>
+        <file>icons/arrow_down.svg</file>
+    </qresource>
+</RCC>

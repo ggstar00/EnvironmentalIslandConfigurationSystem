@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="fuseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fff3e0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff9800;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 保险盒主体 -->
+  <rect x="30" y="25" width="40" height="50" rx="5" fill="url(#fuseGrad)" stroke="#e65100" stroke-width="2"/>
+  
+  <!-- 保险丝座 -->
+  <rect x="35" y="30" width="30" height="15" rx="2" fill="#e0e0e0" stroke="#666" stroke-width="1"/>
+  <rect x="35" y="50" width="30" height="15" rx="2" fill="#e0e0e0" stroke="#666" stroke-width="1"/>
+  
+  <!-- 保险丝 -->
+  <rect x="40" y="35" width="20" height="5" rx="2" fill="#ffeb3b" stroke="#f57c00" stroke-width="1"/>
+  <text x="50" y="39" text-anchor="middle" font-size="6" fill="#333">10A</text>
+  
+  <rect x="40" y="55" width="20" height="5" rx="2" fill="#ffeb3b" stroke="#f57c00" stroke-width="1"/>
+  <text x="50" y="59" text-anchor="middle" font-size="6" fill="#333">16A</text>
+  
+  <!-- 熔断指示 -->
+  <circle cx="63" cy="37" r="2" fill="#4caf50" stroke="#2e7d32" stroke-width="1"/>
+  <circle cx="63" cy="57" r="2" fill="#f44336" stroke="#c62828" stroke-width="1"/>
+  
+  <!-- 输入端子 -->
+  <rect x="15" y="35" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="22" y="39" text-anchor="middle" font-size="5" fill="#fff">L1</text>
+  
+  <rect x="15" y="55" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="22" y="59" text-anchor="middle" font-size="5" fill="#fff">L2</text>
+  
+  <!-- 输出端子 -->
+  <rect x="70" y="35" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="77" y="39" text-anchor="middle" font-size="5" fill="#fff">T1</text>
+  
+  <rect x="70" y="55" width="15" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="77" y="59" text-anchor="middle" font-size="5" fill="#fff">T2</text>
+  
+  <!-- 标识牌 -->
+  <rect x="35" y="15" width="30" height="8" rx="2" fill="#fff" stroke="#333" stroke-width="1"/>
+  <text x="50" y="21" text-anchor="middle" font-size="8" fill="#333">FUSE BOX</text>
+  
+  <!-- 警告标识 -->
+  <polygon points="15,15 25,15 20,25" fill="#f44336" stroke="#c62828" stroke-width="1"/>
+  <text x="20" y="22" text-anchor="middle" font-size="8" fill="#fff">!</text>
+  
+  <!-- 更换指示 -->
+  <text x="50" y="85" text-anchor="middle" font-size="6" fill="#333">定期检查</text>
+  
+  <text x="50" y="95" text-anchor="middle" font-size="8" fill="#333">保险盒</text>
+</svg>

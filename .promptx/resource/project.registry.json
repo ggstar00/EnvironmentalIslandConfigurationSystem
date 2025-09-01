@@ -1,0 +1,103 @@
+{
+  "version": "2.0.0",
+  "source": "project",
+  "metadata": {
+    "version": "2.0.0",
+    "description": "project 级资源注册表",
+    "createdAt": "2025-06-29T08:10:52.248Z",
+    "updatedAt": "2025-06-29T08:10:52.261Z",
+    "resourceCount": 6
+  },
+  "resources": [
+    {
+      "id": "industrial-cpp-expert",
+      "source": "project",
+      "protocol": "role",
+      "name": "Industrial Cpp Expert 角色",
+      "description": "专业角色，提供特定领域的专业能力",
+      "reference": "@project://.promptx/resource/domain/industrial-cpp-expert/industrial-cpp-expert.role.md",
+      "metadata": {
+        "createdAt": "2025-06-29T08:10:52.255Z",
+        "updatedAt": "2025-06-29T08:10:52.255Z",
+        "scannedAt": "2025-06-29T08:10:52.255Z"
+      }
+    },
+    {
+      "id": "cpp-engineering-mindset",
+      "source": "project",
+      "protocol": "thought",
+      "name": "Cpp Engineering Mindset 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@project://.promptx/resource/domain/industrial-cpp-expert/thought/cpp-engineering-mindset.thought.md",
+      "metadata": {
+        "createdAt": "2025-06-29T08:10:52.258Z",
+        "updatedAt": "2025-06-29T08:10:52.258Z",
+        "scannedAt": "2025-06-29T08:10:52.258Z"
+      }
+    },
+    {
+      "id": "industrial-systems-thinking",
+      "source": "project",
+      "protocol": "thought",
+      "name": "Industrial Systems Thinking 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@project://.promptx/resource/domain/industrial-cpp-expert/thought/industrial-systems-thinking.thought.md",
+      "metadata": {
+        "createdAt": "2025-06-29T08:10:52.258Z",
+        "updatedAt": "2025-06-29T08:10:52.258Z",
+        "scannedAt": "2025-06-29T08:10:52.258Z"
+      }
+    },
+    {
+      "id": "qt-ui-design-thinking",
+      "source": "project",
+      "protocol": "thought",
+      "name": "Qt Ui Design Thinking 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@project://.promptx/resource/domain/industrial-cpp-expert/thought/qt-ui-design-thinking.thought.md",
+      "metadata": {
+        "createdAt": "2025-06-29T08:10:52.258Z",
+        "updatedAt": "2025-06-29T08:10:52.258Z",
+        "scannedAt": "2025-06-29T08:10:52.258Z"
+      }
+    },
+    {
+      "id": "industrial-system-development",
+      "source": "project",
+      "protocol": "execution",
+      "name": "Industrial System Development 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@project://.promptx/resource/domain/industrial-cpp-expert/execution/industrial-system-development.execution.md",
+      "metadata": {
+        "createdAt": "2025-06-29T08:10:52.259Z",
+        "updatedAt": "2025-06-29T08:10:52.259Z",
+        "scannedAt": "2025-06-29T08:10:52.259Z"
+      }
+    },
+    {
+      "id": "industrial-systems-expertise",
+      "source": "project",
+      "protocol": "knowledge",
+      "name": "Industrial Systems Expertise 知识库",
+      "description": "知识库，提供专业知识和信息",
+      "reference": "@project://.promptx/resource/domain/industrial-cpp-expert/knowledge/industrial-systems-expertise.knowledge.md",
+      "metadata": {
+        "createdAt": "2025-06-29T08:10:52.259Z",
+        "updatedAt": "2025-06-29T08:10:52.259Z",
+        "scannedAt": "2025-06-29T08:10:52.259Z"
+      }
+    }
+  ],
+  "stats": {
+    "totalResources": 6,
+    "byProtocol": {
+      "role": 1,
+      "thought": 3,
+      "execution": 1,
+      "knowledge": 1
+    },
+    "bySource": {
+      "project": 6
+    }
+  }
+}

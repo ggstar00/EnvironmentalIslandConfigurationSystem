@@ -1,0 +1,13 @@
+&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;!-- 保存图标 --&gt;
+  &lt;g stroke="#333" stroke-width="1" fill="none"&gt;
+    &lt;!-- 磁盘 --&gt;
+    &lt;rect x="2" y="2" width="12" height="12" fill="#E0E0E0" stroke="#333" rx="1"/&gt;
+    &lt;rect x="3" y="3" width="8" height="6" fill="#FFF" stroke="#333" rx="0.5"/&gt;
+    &lt;rect x="4" y="10" width="6" height="3" fill="#333"/&gt;
+    
+    &lt;!-- 写保护滑块 --&gt;
+    &lt;rect x="11" y="4" width="2" height="3" fill="#666" rx="1"/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;

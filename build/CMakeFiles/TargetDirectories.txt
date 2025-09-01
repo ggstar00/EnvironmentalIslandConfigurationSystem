@@ -1,0 +1,14 @@
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/SCADADesigner.dir
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/SCADARuntime.dir
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/IndustrialSCADA_lrelease.dir
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/release_translations.dir
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/edit_cache.dir
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/rebuild_cache.dir
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/list_install_components.dir
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/install.dir
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/install/local.dir
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/install/strip.dir
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/SCADADesigner_autogen_timestamp_deps.dir
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/SCADADesigner_autogen.dir
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/SCADARuntime_autogen_timestamp_deps.dir
+E:/job/EnvironmentalIslandConfigurationSystem/build/CMakeFiles/SCADARuntime_autogen.dir

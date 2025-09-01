@@ -1,0 +1,58 @@
+&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;!-- 粉尘计 --&gt;
+  &lt;g stroke="#333" stroke-width="2" fill="none"&gt;
+    &lt;!-- 主体外壳 --&gt;
+    &lt;rect x="8" y="8" width="32" height="24" fill="#F0F8FF" stroke="#0066CC" rx="4"/&gt;
+    
+    &lt;!-- 显示屏 --&gt;
+    &lt;rect x="12" y="12" width="16" height="10" fill="#000" stroke="#333" rx="2"/&gt;
+    
+    &lt;!-- 数字显示 --&gt;
+    &lt;text x="20" y="19" text-anchor="middle" font-family="monospace" font-size="8" fill="#00FF00"&gt;125.3&lt;/text&gt;
+    &lt;text x="20" y="27" text-anchor="middle" font-family="Arial" font-size="6" fill="#00FF00"&gt;mg/m³&lt;/text&gt;
+    
+    &lt;!-- 激光检测区域 --&gt;
+    &lt;rect x="30" y="14" width="8" height="6" fill="#FFE6E6" stroke="#CC0000" rx="1"/&gt;
+    
+    &lt;!-- 激光束 --&gt;
+    &lt;g stroke="#FF0000" stroke-width="1" opacity="0.8"&gt;
+      &lt;line x1="32" y1="17" x2="36" y2="17"/&gt;
+      &lt;line x1="31" y1="16" x2="37" y2="16"/&gt;
+      &lt;line x1="31" y1="18" x2="37" y2="18"/&gt;
+    &lt;/g&gt;
+    
+    &lt;!-- 粉尘颗粒 --&gt;
+    &lt;g fill="#999" opacity="0.6"&gt;
+      &lt;circle cx="32" cy="15" r="0.5"/&gt;
+      &lt;circle cx="34" cy="17" r="0.5"/&gt;
+      &lt;circle cx="36" cy="16" r="0.5"/&gt;
+      &lt;circle cx="33" cy="18" r="0.5"/&gt;
+      &lt;circle cx="35" cy="15" r="0.5"/&gt;
+    &lt;/g&gt;
+    
+    &lt;!-- 控制按钮 --&gt;
+    &lt;g fill="#DDD" stroke="#666"&gt;
+      &lt;circle cx="14" cy="26" r="2"/&gt;
+      &lt;circle cx="20" cy="26" r="2"/&gt;
+      &lt;circle cx="26" cy="26" r="2"/&gt;
+    &lt;/g&gt;
+    
+    &lt;!-- 指示灯 --&gt;
+    &lt;circle cx="32" cy="26" r="1.5" fill="#00FF00"/&gt;
+    &lt;circle cx="36" cy="26" r="1.5" fill="#FF0000"/&gt;
+    
+    &lt;!-- 连接线缆 --&gt;
+    &lt;g stroke="#666" stroke-width="2"&gt;
+      &lt;line x1="24" y1="32" x2="24" y2="36"/&gt;
+      &lt;line x1="22" y1="36" x2="26" y2="36"/&gt;
+    &lt;/g&gt;
+    
+    &lt;!-- 气体采样管 --&gt;
+    &lt;line x1="40" y1="17" x2="44" y2="17" stroke="#0066CC" stroke-width="3"/&gt;
+    &lt;polygon points="42,15 42,19 46,17" fill="#0066CC"/&gt;
+    
+    &lt;!-- 标识文字 --&gt;
+    &lt;text x="24" y="44" text-anchor="middle" font-family="Arial" font-size="8" fill="#333"&gt;粉尘计&lt;/text&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;

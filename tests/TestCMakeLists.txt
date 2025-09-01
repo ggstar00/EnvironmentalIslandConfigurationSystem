@@ -1,0 +1,28 @@
+cmake_minimum_required(VERSION 3.16)
+
+# 创建测试可执行文件
+add_executable(TestHMIDesigner
+    test_hmi_designer.cpp
+    src/modules/designer/HMIDesigner.cpp
+    src/modules/designer/ToolboxWidget.cpp
+    src/modules/designer/DesignerGraphicsView.cpp
+    src/modules/designer/GraphicElement.cpp
+    src/core/CommonTypes.h
+)
+
+# 设置Qt组件
+find_package(Qt6 REQUIRED COMPONENTS Core Widgets Gui)
+target_link_libraries(TestHMIDesigner Qt6::Core Qt6::Widgets Qt6::Gui)
+
+# 设置包含目录
+target_include_directories(TestHMIDesigner PRIVATE 
+    ${CMAKE_CURRENT_SOURCE_DIR}/src
+    ${CMAKE_CURRENT_SOURCE_DIR}
+)
+
+# 自动处理Qt的MOC
+set_target_properties(TestHMIDesigner PROPERTIES
+    AUTOMOC ON
+    AUTOUIC ON
+    AUTORCC ON
+)

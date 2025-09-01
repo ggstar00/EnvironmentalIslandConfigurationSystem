@@ -1,0 +1,5 @@
+&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;!-- 多边形 --&gt;
+  &lt;polygon points="24,8 36,16 36,32 24,40 12,32 12,16" fill="#E0E0E0" stroke="#333" stroke-width="2"/&gt;
+&lt;/svg&gt;

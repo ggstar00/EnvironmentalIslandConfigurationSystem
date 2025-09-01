@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="sensorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffecb3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff9800;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 传感器主体 -->
+  <rect x="35" y="40" width="30" height="35" rx="3" fill="url(#sensorGrad)" stroke="#e65100" stroke-width="2"/>
+  
+  <!-- 探头 -->
+  <rect x="45" y="25" width="10" height="15" fill="#666" stroke="#333" stroke-width="1"/>
+  <circle cx="50" cy="20" r="5" fill="#ff5722" stroke="#bf360c" stroke-width="1"/>
+  
+  <!-- 显示窗口 -->
+  <rect x="40" y="45" width="20" height="15" rx="2" fill="#000" stroke="#333" stroke-width="1"/>
+  <text x="50" y="55" text-anchor="middle" font-size="8" fill="#ff6b35">25°C</text>
+  
+  <!-- 接线盒 -->
+  <rect x="40" y="65" width="20" height="8" fill="#ccc" stroke="#666" stroke-width="1"/>
+  
+  <!-- 连接线缆 -->
+  <path d="M 50 75 Q 30 80 15 85" stroke="#333" stroke-width="2" fill="none"/>
+  <path d="M 50 75 Q 70 80 85 85" stroke="#333" stroke-width="2" fill="none"/>
+  
+  <!-- 接线端子 -->
+  <rect x="10" y="82" width="10" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  <rect x="80" y="82" width="10" height="6" fill="#666" stroke="#333" stroke-width="1"/>
+  
+  <!-- 刻度标记 -->
+  <path d="M 70 30 L 75 25 M 70 35 L 73 32 M 70 40 L 73 37" stroke="#666" stroke-width="1"/>
+  
+  <!-- 状态指示灯 -->
+  <circle cx="58" cy="48" r="2" fill="#4caf50" stroke="#2e7d32" stroke-width="1"/>
+  
+  <text x="50" y="10" text-anchor="middle" font-size="8" fill="#333">温度传感器</text>
+</svg>

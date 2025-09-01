@@ -1,0 +1,3 @@
+D:\QT\qt6\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\SCADARuntime.dir/objects.a
+D:\QT\qt6\Tools\mingw1120_64\bin\ar.exe qc CMakeFiles\SCADARuntime.dir/objects.a @CMakeFiles\SCADARuntime.dir\objects1.rsp
+D:\QT\qt6\Tools\mingw1120_64\bin\g++.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\SCADARuntime.dir/objects.a -Wl,--no-whole-archive -o SCADARuntime.exe -Wl,--out-implib,libSCADARuntime.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\SCADARuntime.dir\linkLibs.rsp

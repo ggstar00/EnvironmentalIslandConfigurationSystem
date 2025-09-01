@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="vfdGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e3f2fd;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1976d2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 变频器机箱 -->
+  <rect x="25" y="20" width="50" height="60" rx="5" fill="url(#vfdGrad)" stroke="#0d47a1" stroke-width="2"/>
+  
+  <!-- 显示面板 -->
+  <rect x="30" y="25" width="40" height="20" rx="2" fill="#000" stroke="#333" stroke-width="1"/>
+  <text x="50" y="38" text-anchor="middle" font-size="10" fill="#00ff00">50.0Hz</text>
+  
+  <!-- 控制按键 -->
+  <rect x="32" y="50" width="8" height="6" rx="1" fill="#4caf50" stroke="#2e7d32" stroke-width="1"/>
+  <text x="36" y="55" text-anchor="middle" font-size="4" fill="#fff">RUN</text>
+  
+  <rect x="42" y="50" width="8" height="6" rx="1" fill="#f44336" stroke="#c62828" stroke-width="1"/>
+  <text x="46" y="55" text-anchor="middle" font-size="4" fill="#fff">STOP</text>
+  
+  <rect x="52" y="50" width="8" height="6" rx="1" fill="#ff9800" stroke="#e65100" stroke-width="1"/>
+  <text x="56" y="55" text-anchor="middle" font-size="4" fill="#fff">SET</text>
+  
+  <!-- 状态指示灯 -->
+  <circle cx="35" cy="65" r="3" fill="#4caf50" stroke="#2e7d32" stroke-width="1"/>
+  <text x="40" y="68" font-size="6" fill="#333">RUN</text>
+  
+  <circle cx="55" cy="65" r="3" fill="#ffeb3b" stroke="#f57c00" stroke-width="1"/>
+  <text x="60" y="68" font-size="6" fill="#333">WARN</text>
+  
+  <!-- 散热孔 -->
+  <rect x="27" y="22" width="2" height="15" fill="#666"/>
+  <rect x="30" y="22" width="2" height="15" fill="#666"/>
+  <rect x="68" y="22" width="2" height="15" fill="#666"/>
+  <rect x="71" y="22" width="2" height="15" fill="#666"/>
+  
+  <!-- 电源输入 -->
+  <rect x="10" y="35" width="15" height="8" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="17" y="41" text-anchor="middle" font-size="6" fill="#fff">AC</text>
+  
+  <!-- 电机输出 -->
+  <rect x="75" y="35" width="15" height="8" fill="#666" stroke="#333" stroke-width="1"/>
+  <text x="82" y="41" text-anchor="middle" font-size="6" fill="#fff">M</text>
+  
+  <!-- 控制信号 -->
+  <rect x="10" y="55" width="15" height="6" fill="#ff5722" stroke="#d84315" stroke-width="1"/>
+  <text x="17" y="59" text-anchor="middle" font-size="5" fill="#fff">0-10V</text>
+  
+  <text x="50" y="95" text-anchor="middle" font-size="8" fill="#333">变频器</text>
+</svg>
